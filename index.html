@@ -69,6 +69,18 @@ p { margin: 0; }
 @media (max-width: 300px) { .bar-r { gap: 3px; } .pn { padding: 9px 9px; } .lang button { padding: 9px 7px; } }
 @media (max-width: 420px) { .lang .lf { display: none; } .lang .ls { display: inline; } .lang button { padding: 9px 10px; } .ig { padding: 7px 6px; } .top .wrap, .top .bar { padding-left: 12px; padding-right: 12px; } }
 
+/* nyhetsrutan, fylls från NYHETER i skriptet */
+.news { padding-top: 4px; padding-bottom: 8px; }
+.news-box { display: flex; gap: 16px; align-items: flex-start; border: 1.5px solid var(--moss); border-radius: 18px; padding: 16px 20px; background: rgba(52,81,59,.35); }
+.news-tag { flex: none; font: 700 13px/1 var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--coal); background: var(--brass); border-radius: 999px; padding: 7px 12px; margin-top: 2px; }
+.news-body { color: var(--lichen); font: 400 16px/1.5 var(--body); }
+.news-body strong { color: var(--straw); font-weight: 600; }
+.news-body ul { margin: 6px 0 0; padding: 0; list-style: none; }
+.news-body li { position: relative; padding-left: 18px; }
+.news-body li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: var(--brass); }
+.news-body .news-more { display: inline-block; margin-top: 6px; color: var(--brass); }
+@media (max-width: 560px) { .news-box { flex-direction: column; gap: 10px; padding: 14px 16px; } .news-body { font-size: 15px; } }
+
 /* hjälte */
 .hero { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: end; padding-top: 40px; }
 .hero-text { padding-bottom: 96px; }
@@ -265,6 +277,8 @@ footer { background: #15241B; color: #B9C6B6; padding: 36px 0 44px; font-size: 1
     </div>
   </div>
 
+  <div class="wrap news" aria-live="polite"><div class="news-box" id="news"></div></div>
+
   <div class="wrap hero">
     <div class="hero-text">
       <h1 data-t="h1">Hela lagret i fickan</h1>
@@ -383,6 +397,18 @@ footer { background: #15241B; color: #B9C6B6; padding: 36px 0 44px; font-size: 1
         <ul>
           <li data-t="f4_1">Länkar till ditt lands myndigheter för krisberedskap</li>
           <li data-t="f4_2">Ladda upp PDF och bilder eller skriv egen text</li>
+        </ul>
+      </div>
+    </article>
+    <article class="feature">
+      <div class="f-media shot"><img data-img="s-guide" alt="" data-alt="alt10" loading="lazy"></div>
+      <div class="f-text">
+        <h3 data-t="f7_h">Guide för nybörjare, inbyggd i appen</h3>
+        <p data-t="f7_p">Fliken Börja preppa tar dig igenom beredskapen hemma i fem steg. Gratis och fungerar utan internet.</p>
+        <ul>
+          <li data-t="f7_1">Räknare som gör en inköpslista för ert hushåll</li>
+          <li data-t="f7_2">Familjens krisplan, väsklistor, test och övningar</li>
+          <li data-t="f7_3">Påminnelse om att öva två gånger om året</li>
         </ul>
       </div>
     </article>
@@ -604,6 +630,9 @@ var T = {
     alt1: "Startsidan i appen med antal varor och vad som går ut snart",
     alt2: "Lagret i appen med varor och bäst före-datum",
     alt9: "En vara med tre bäst före-datum samlade på ett kort",
+    alt10: "Fliken Börja preppa i appen med guidens fem steg",
+    f7_h: "Guide för nybörjare, inbyggd i appen", f7_p: "Fliken Börja preppa tar dig igenom beredskapen hemma i fem steg. Gratis och fungerar utan internet.",
+    f7_1: "Räknare som gör en inköpslista för ert hushåll", f7_2: "Familjens krisplan, väsklistor, test och övningar", f7_3: "Påminnelse om att öva två gånger om året",
     f6_h: "Samma vara, flera datum", f6_p: "Har du köpt samma vara vid olika tillfällen? Då samlas den på ett kort, med alla bäst före-datum i en lista.",
     f6_1: "Se hur många som går ut när, och hur stor del varje datum är", f6_2: "Minus tar alltid från det som går ut först", f6_3: "Plus frågar vilket datum som ska öka",
     alt3: "En bug out bag i appen med allt som är packat",
@@ -675,6 +704,9 @@ var T = {
     alt1: "The start screen with the number of items and what expires soon",
     alt2: "The stock with items and best before dates",
     alt9: "One item with three best before dates gathered on one card",
+    alt10: "The Start prepping tab in the app with the five steps of the guide",
+    f7_h: "A guide for beginners, built into the app", f7_p: "The Start prepping tab takes you through preparedness at home in five steps. Free and works offline.",
+    f7_1: "A calculator that makes a shopping list for your household", f7_2: "Family emergency plan, bag lists, a quiz and drills", f7_3: "A reminder to practise twice a year",
     f6_h: "Same item, several dates", f6_p: "Bought the same item at different times? It is gathered on one card, with all best before dates in one list.",
     f6_1: "See how many expire when, and how big a share each date is", f6_2: "Minus always takes from the one that expires first", f6_3: "Plus asks which date to increase",
     alt3: "A bug out bag in the app with everything packed",
@@ -739,6 +771,37 @@ function render() {
   document.querySelectorAll("[data-lang]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-lang") === lang ? "true" : "false"); });
   inspRita();
   calc();
+  renderNews();
+}
+
+/* NYHETER: rutan högst upp visar ETT meddelande, det nyaste som gäller just nu.
+   Lägg nyast först. fran = första dagen det visas. till = sista dagen (valfritt, annars 60 dagar).
+   tag = texten i den gula etiketten (valfritt, annars Nytt / New).
+   Exempel på erbjudande en vecka:
+   { fran: "2027-09-20", till: "2027-09-26", sv: { tag: "Erbjudande", rubrik: "...", rader: ["..."] }, en: { tag: "Offer", rubrik: "...", rader: ["..."] } } */
+var NYHETER = [
+  { fran: "2026-12-03", sv: { rubrik: "Nytt i version 1.4.0", rader: ["Välkomstruta som visar var du börjar", "Mål i dagar är nu gratis för alla"] },
+                        en: { rubrik: "New in version 1.4.0", rader: ["A welcome screen that shows you where to start", "Goal in days is now free for everyone"] } },
+  { fran: "2026-12-01", sv: { rubrik: "Nytt i version 1.3.0", rader: ["Samma vara med flera bäst före-datum samlas på ett kort"] },
+                        en: { rubrik: "New in version 1.3.0", rader: ["The same item with several best before dates gathered on one card"] } }
+];
+var NYHET_DAGAR = 60;
+var NYHET_TOM = {
+  sv: { tag: "Prepper Stock", text: "Appen blir bättre hela tiden. Har du funderingar eller idéer? Hör gärna av dig till <a href=\"mailto:prepperstock.global@gmail.com\">prepperstock.global@gmail.com</a>" },
+  en: { tag: "Prepper Stock", text: "The app keeps getting better. Questions or ideas? Feel free to get in touch at <a href=\"mailto:prepperstock.global@gmail.com\">prepperstock.global@gmail.com</a>" }
+};
+function renderNews() {
+  var box = document.getElementById("news"); if (!box) return;
+  var l = lang === "sv" ? "sv" : "en", nu = Date.now(), dag = 864e5;
+  var n = NYHETER.filter(function (x) {
+    var fran = new Date(x.fran + "T00:00:00").getTime();
+    var till = x.till ? new Date(x.till + "T00:00:00").getTime() + dag : fran + NYHET_DAGAR * dag;
+    return nu >= fran && nu < till;
+  })[0];
+  if (!n) { box.innerHTML = '<span class="news-tag">' + NYHET_TOM[l].tag + '</span><div class="news-body">' + NYHET_TOM[l].text + '</div>'; return; }
+  var t = n[l];
+  box.innerHTML = '<span class="news-tag">' + (t.tag || (l === "sv" ? "Nytt" : "New")) + '</span><div class="news-body"><strong>' + t.rubrik + '</strong><ul>' +
+    t.rader.map(function (r) { return '<li>' + r + '</li>'; }).join("") + '</ul></div>';
 }
 
 /* räknaren */
