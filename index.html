@@ -366,6 +366,18 @@ footer { background: #15241B; color: #B9C6B6; padding: 36px 0 44px; font-size: 1
       </div>
     </article>
     <article class="feature">
+      <div class="f-media shot"><img data-img="s-shop" alt="" data-alt="alt20" loading="lazy"></div>
+      <div class="f-text">
+        <h3 data-t="f8_h">Inköpslistan skriver sig själv</h3>
+        <p data-t="f8_p">Sätt min och max på en vara. När du har mindre än ditt minimum hemma hamnar varan på inköpslistan i Packlistor, med hur mycket du ska köpa.</p>
+        <ul>
+          <li data-t="f8_1">Förslaget fyller på upp till max, i hela förpackningar</li>
+          <li data-t="f8_2">Bocka av när du har handlat, så uppdateras lagret</li>
+          <li data-t="f8_3">Egna rader och dela listan som text eller PDF</li>
+        </ul>
+      </div>
+    </article>
+    <article class="feature">
       <div class="f-media pair"><img data-img="s-bob-lista" alt="" data-alt="alt7" loading="lazy"><span class="f-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><img data-img="s-bob" alt="" data-alt="alt3" loading="lazy"></div>
       <div class="f-text">
         <h3 data-t="f3_h">Bug out bag, packad och klar</h3>
@@ -498,6 +510,7 @@ footer { background: #15241B; color: #B9C6B6; padding: 36px 0 44px; font-size: 1
         <h3>Prepper Stock Pro</h3>
         <p class="price" data-t="pro_p">99 kr, ett engångsköp</p>
         <ul>
+          <li data-t="pro_8">Automatisk inköpslista med min och max</li>
           <li data-t="pro_1">Obegränsat med varor, väskor, bilar och bilder</li>
           <li data-t="pro_2">Lägg en hel väska i bilen</li>
           <li data-t="pro_3">Egna fält och egna flikar</li>
@@ -636,6 +649,7 @@ var T = {
     f7_h: "Guide för nybörjare, inbyggd i appen", f7_p: "Fliken Börja preppa tar dig igenom beredskapen hemma i fem steg. Gratis och fungerar utan internet.",
     f7_1: "Räknare som gör en inköpslista för ert hushåll", f7_2: "Familjens krisplan, väsklistor, test och övningar", f7_3: "Påminnelse om att öva två gånger om året",
     f6_h: "Samma vara, flera datum", f6_p: "Har du köpt samma vara vid olika tillfällen? Då samlas den på ett kort, med alla bäst före-datum i en lista.",
+    f8_h: "Inköpslistan skriver sig själv", f8_p: "Sätt min och max på en vara. När du har mindre än ditt minimum hemma hamnar varan på inköpslistan i Packlistor, med hur mycket du ska köpa.", f8_1: "Förslaget fyller på upp till max, i hela förpackningar", f8_2: "Bocka av när du har handlat, så uppdateras lagret", f8_3: "Egna rader och dela listan som text eller PDF", alt20: "Inköpslistan i appen med varor under minimum och hur mycket som ska köpas", pro_8: "Automatisk inköpslista med min och max",
     f6_1: "Se hur många som går ut när, och hur stor del varje datum är", f6_2: "Minus tar alltid från det som går ut först", f6_3: "Plus frågar vilket datum som ska öka",
     alt3: "En bug out bag i appen med allt som är packat",
     alt4: "Krisberedskap med myndighetens råd", alt5: "En bil i appen med en hel väska i bilen", alt6: "Så länge räcker lagret, med dagar mat, dagar vatten och ett mål", alt7: "Fliken Bug Out Bag med väskorna", alt8: "Fliken Bilar med bilarna",
@@ -710,6 +724,7 @@ var T = {
     f7_h: "A guide for beginners, built into the app", f7_p: "The Start prepping tab takes you through preparedness at home in five steps. Free and works offline.",
     f7_1: "A calculator that makes a shopping list for your household", f7_2: "Family emergency plan, bag lists, a quiz and drills", f7_3: "A reminder to practise twice a year",
     f6_h: "Same item, several dates", f6_p: "Bought the same item at different times? It is gathered on one card, with all best before dates in one list.",
+    f8_h: "The shopping list writes itself", f8_p: "Set a min and max on an item. When you have less than your minimum at home, the item goes on the shopping list in Packing lists, with how much to buy.", f8_1: "The suggestion tops up to max, in whole packs", f8_2: "Tick it off when you have bought it, and your stock is updated", f8_3: "Your own rows, and share the list as text or PDF", alt20: "The shopping list in the app with items below minimum and how much to buy", pro_8: "Automatic shopping list with min and max",
     f6_1: "See how many expire when, and how big a share each date is", f6_2: "Minus always takes from the one that expires first", f6_3: "Plus asks which date to increase",
     alt3: "A bug out bag in the app with everything packed",
     alt4: "Crisis preparedness with official advice", alt5: "A car in the app with a whole bag inside", alt6: "How long the stock lasts, with days of food, days of water and a goal", alt7: "The Bug Out Bag tab with the bags", alt8: "The Cars tab with the cars",
@@ -782,6 +797,8 @@ function render() {
    Exempel på erbjudande en vecka:
    { fran: "2027-09-20", till: "2027-09-26", sv: { tag: "Erbjudande", rubrik: "...", rader: ["..."] }, en: { tag: "Offer", rubrik: "...", rader: ["..."] } } */
 var NYHETER = [
+  { fran: "2026-12-16", sv: { rubrik: "Nytt i version 1.8.0", rader: ["Inköpslista med min och max: appen lägger varan på listan när du har mindre än ditt minimum hemma (Pro)", "Nya Packlistor med Packlistor och Inköpslista överst", "Antal förpackningar vid varje datum och korta förklaringar bakom i-knappar"] },
+                        en: { rubrik: "New in version 1.8.0", rader: ["Shopping list with min and max: the app adds an item when you have less than your minimum at home (Pro)", "New Packing lists with Packing lists and Shopping list at the top", "Number of packs at every date and short explanations behind i buttons"] } },
   { fran: "2026-12-12", sv: { rubrik: "Nytt i version 1.7.0", rader: ["Nytt varukort med det viktigaste först och resten under Fler detaljer", "Varje vara visar hur många dagar den räcker för ert hushåll", "Ny bildruta och tydligare knappar på varans sida"] },
                         en: { rubrik: "New in version 1.7.0", rader: ["A new item form with the most important fields first and the rest under More details", "Each item shows how many days it lasts for your household", "A new picture box and clearer buttons on the item page"] } },
   { fran: "2026-12-09", sv: { rubrik: "Nytt i version 1.6.0", rader: ["Packlistor med nytt utseende och knappen Dölj packade", "Anteckningar med nytt utseende och en Spara-knapp"] },
