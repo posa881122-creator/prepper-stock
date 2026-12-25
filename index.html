@@ -139,6 +139,28 @@ a.store small { opacity: .9; }
 .fine { font-size: 15px; color: #C9D3C4; margin-top: 18px; max-width: 40em; }
 
 /* funktioner */
+/* Familjesynk: mörkt band med två telefoner, samma stil som filmen (Poles 25 dec 2026) */
+.famband { background: #0F130E; color: #EDEBDD; padding: 88px 0 0; overflow: hidden; }
+.fam-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 40px; align-items: center; }
+.fam-img { display: block; width: calc(100% + 110px); max-width: none; margin: 0 -40px 0 -70px; height: auto; align-self: end; }
+.fam-text { padding-bottom: 88px; }
+.famband h2 { color: #fff; font-size: clamp(64px, 8.4vw, 118px); line-height: .92; text-transform: uppercase; letter-spacing: 0; margin: 14px 0 22px; }
+.famband h2 span { display: block; }
+.famband h2 .ut { color: transparent; -webkit-text-stroke: 2.5px #F0B53C; }
+.fam-tag { display: flex; gap: 8px; margin: 0; }
+.fam-tag span { font-weight: 700; font-size: 14px; padding: 5px 12px; border-radius: 999px; background: #D4A537; color: #1B241D; }
+.fam-tag span + span { background: transparent; color: #F0B53C; box-shadow: inset 0 0 0 1.5px #D4A537; }
+.famband .fam-lead { font-weight: 700; font-size: 1.2em; color: #fff; margin: 0; }
+.famband .fam-text p + p { margin-top: 12px; color: #C9CBBB; }
+.famband ul { margin: 20px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.famband li { position: relative; padding-left: 28px; }
+.famband li::before { content: ""; position: absolute; left: 0; top: .5em; width: 12px; height: 12px; border-radius: 50%; background: #F0B53C; }
+@media (max-width: 860px) {
+  .famband { padding-top: 56px; }
+  .fam-grid { grid-template-columns: 1fr; gap: 28px; }
+  .fam-text { padding-bottom: 0; }
+  .fam-img { width: calc(100% + 32px); max-width: none; margin: 0 -16px; }
+}
 .features { padding: 96px 0 40px; }
 .feature { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; padding: 40px 0; }
 .feature:nth-child(even) .f-media { order: 2; }
@@ -330,21 +352,26 @@ footer { background: #15241B; color: #B9C6B6; padding: 36px 0 44px; font-size: 1
   </div>
 </section>
 
+<section class="famband" id="familjesynk" aria-labelledby="fam-h">
+  <div class="wrap fam-grid">
+    <div class="fam-text">
+      <p class="fam-tag"><span data-t="fb_new"></span><span data-t="fb_free"></span></p>
+      <h2 id="fam-h"><span data-t="fb_1"></span><span class="ut" data-t="fb_2"></span></h2>
+      <p class="fam-lead" data-t="f9_h"></p>
+      <p data-t="f9_p"></p>
+      <ul>
+        <li data-t="f9_1"></li>
+        <li data-t="f9_2"></li>
+        <li data-t="f9_3"></li>
+        <li data-t="f9_4"></li>
+      </ul>
+    </div>
+    <img class="fam-img" data-img="familj" alt="" data-alt="alt21" width="1500" height="1180">
+  </div>
+</section>
+
 <section class="features" aria-label="Funktioner" data-al="features">
   <div class="wrap">
-    <article class="feature">
-      <div class="f-media pair"><img data-img="s-synk" alt="" data-alt="alt21" loading="lazy"><span class="f-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><img data-img="s-synk2" alt="" data-alt="alt22" loading="lazy"></div>
-      <div class="f-text">
-        <h3 data-t="f9_h"></h3>
-        <p data-t="f9_p"></p>
-        <ul>
-          <li data-t="f9_1"></li>
-          <li data-t="f9_2"></li>
-          <li data-t="f9_3"></li>
-          <li data-t="f9_4"></li>
-        </ul>
-      </div>
-    </article>
     <article class="feature">
       <div class="f-media pair two"><img data-img="s-plats" alt="" data-alt="alt23" loading="lazy"><img data-img="s-steg" alt="" data-alt="alt24" loading="lazy"></div>
       <div class="f-text">
@@ -643,12 +670,12 @@ var T = {
     f4_h: "Krisberedskap, även när nätet är nere",
     f4_p: "Välj ditt land så visas länkar till rätt myndigheter. Spara deras råd som PDF, bilder eller egen text, så finns det kvar i telefonen även utan mobilnät.",
     f4_1: "Länkar till ditt lands myndigheter för krisberedskap", f4_2: "Ladda upp PDF och bilder eller skriv egen text",
-    f9_h: "Familjesynk: samma lager i hela familjens telefoner", f9_p: "En handlar, en annan packar väskan, och alla ser vad ni har hemma. På samma wifi synkar telefonerna direkt med varandra, även när internet ligger nere.",
-    f9_1: "Fungerar mellan Android och iPhone", f9_2: "Inget konto och ingen server, allt är krypterat med er familjekod", f9_3: "Du ser vad som är nytt innan det läggs in", f9_4: "Gratis för alla, och du väljer själv vad som delas",
+    fb_new: "Nyhet", fb_free: "Gratis för alla", fb_1: "Familje", fb_2: "synk", f9_h: "Samma lager i hela familjens telefoner", f9_p: "En handlar, en annan packar väskan, och alla ser vad ni har hemma. På samma wifi synkar telefonerna direkt med varandra, även när internet ligger nere.",
+    f9_1: "Fungerar mellan Android och iPhone", f9_2: "Inget konto och ingen server, allt är krypterat med er familjekod", f9_3: "Du ser vad som är nytt innan det läggs in", f9_4: "Du väljer själv vad som delas",
     f10_h: "När det är svårt att tänka klart", f10_p: "Under press glömmer man lätt även det självklara. Var ligger ficklampan? Var skulle vi träffas? Vem ringer vi? Bestäm det en lugn dag och lägg in det i appen. Då har hela familjen svaren i sina egna telefoner, även barnen, och ingen behöver minnas allt själv.",
-    f10_1: "Mötesplatser med bild och vad ni gör om någon dröjer", f10_2: "Telefonnummer till familjen, farmor och grannen", f10_3: "Egna instruktioner steg för steg (Pro): vad ni gör och var sakerna ligger", f10_4: "Går att läsa även utan internet",
+    f10_1: "Mötesplatser med bild, koordinater och vad ni gör om någon dröjer", f10_2: "Telefonnummer till familjen, farmor och grannen", f10_3: "Egna instruktioner steg för steg (Pro): vad ni gör och var sakerna ligger", f10_4: "Går att läsa även utan internet",
     f10_n: "Instruktionerna ligger i Krisberedskap. Slå på den i Familjesynk om de ska följa med till de andra. Skriv också de viktigaste numren på papper, om telefonen laddar ur. Vid akut fara, ring 112.",
-    alt21: "Familjesynk i appen med en telefon i närheten och knappen Synka", alt22: "Det som är nytt från en annan i familjen, innan det läggs in", alt23: "En mötesplats i appen med karta och beskrivning", alt24: "En egen instruktion i fyra steg för strömavbrott", free_7: "Familjesynk",
+    alt21: "Två telefoner som synkar: Sara trycker på Synka och Markus ser vad som är nytt", alt23: "En mötesplats i appen med karta och beskrivning", alt24: "En egen instruktion i fyra steg för strömavbrott", free_7: "Familjesynk",
     langs_h: "Finns på 11 språk", langs_p: "Välj språk i appens inställningar. Hela appen byter språk, även hjälptexterna.",
     insp_h: "Bilder och inspiration", insp_p: "Lager, väskor och utrustning. Titta in i galleriet.", insp_mer: "Se hela galleriet", galleri: "Galleri", film: "Film",
     priv_h: "Helt offline. Ditt lager stannar hos dig.",
@@ -724,12 +751,12 @@ var T = {
     f4_h: "Crisis preparedness, even when the network is down",
     f4_p: "Choose your country and the app shows links to the right authorities. Save their advice as PDF, pictures or your own text, so it stays on your phone even without mobile coverage.",
     f4_1: "Links to your country's authorities for preparedness", f4_2: "Upload PDF and pictures or write your own text",
-    f9_h: "Family Sync: the same stock on the whole family's phones", f9_p: "One shops, another packs the bag, and everyone sees what you have at home. On the same wifi the phones sync directly with each other, even when the internet is down.",
-    f9_1: "Works between Android and iPhone", f9_2: "No account and no server, everything is encrypted with your family code", f9_3: "You see what is new before it is added", f9_4: "Free for everyone, and you choose what to share",
+    fb_new: "New", fb_free: "Free for everyone", fb_1: "Family", fb_2: "Sync", f9_h: "The same stock on the whole family's phones", f9_p: "One shops, another packs the bag, and everyone sees what you have at home. On the same wifi the phones sync directly with each other, even when the internet is down.",
+    f9_1: "Works between Android and iPhone", f9_2: "No account and no server, everything is encrypted with your family code", f9_3: "You see what is new before it is added", f9_4: "You choose what to share",
     f10_h: "When it is hard to think clearly", f10_p: "Under pressure it is easy to forget even the obvious. Where is the flashlight? Where were we going to meet? Who do we call? Decide on a calm day and put it in the app. Then the whole family has the answers on their own phones, the children too, and nobody has to remember everything alone.",
-    f10_1: "Meeting points with a picture and what to do if someone is late", f10_2: "Phone numbers for the family, Grandma and the neighbour", f10_3: "Your own step by step instructions (Pro): what to do and where things are", f10_4: "Readable without internet",
+    f10_1: "Meeting points with a picture, coordinates and what to do if someone is late", f10_2: "Phone numbers for the family, Grandma and the neighbour", f10_3: "Your own step by step instructions (Pro): what to do and where things are", f10_4: "Readable without internet",
     f10_n: "The instructions are in Crisis preparedness. Turn it on in Family Sync if you want the others to get them. Write the most important numbers on paper too, in case the phone runs out of battery. In an emergency, call your local emergency number.",
-    alt21: "Family Sync in the app with a phone nearby and the Sync button", alt22: "What is new from someone else in the family, before it is added", alt23: "A meeting point in the app with a map and a description", alt24: "Your own four step instruction for a power cut", free_7: "Family Sync",
+    alt21: "Two phones syncing: Sarah taps Sync and Mark sees what is new", alt23: "A meeting point in the app with a map and a description", alt24: "Your own four step instruction for a power cut", free_7: "Family Sync",
     langs_h: "Available in 11 languages", langs_p: "Choose the language in the app settings. The whole app switches, including the help texts.",
     insp_h: "Pictures and inspiration", insp_p: "Stockpiles, bags and gear. Take a look in the gallery.", insp_mer: "See the whole gallery", galleri: "Gallery", film: "Video",
     priv_h: "Fully offline. Your stock stays with you.",
