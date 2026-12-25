@@ -142,7 +142,7 @@ a.store small { opacity: .9; }
 /* Familjesynk: mörkt band med två telefoner, samma stil som filmen (Poles 25 dec 2026) */
 .famband { background: #0F130E; color: #EDEBDD; padding: 88px 0 0; overflow: hidden; }
 .fam-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 40px; align-items: center; }
-.fam-img { display: block; width: calc(100% + 110px); max-width: none; margin: 0 -40px 0 -70px; height: auto; align-self: end; position: relative; }
+.fam-img { display: block; width: calc(100% + 66px); max-width: none; margin: 0 -40px 0 -26px; height: auto; align-self: end; position: relative; }
 .fam-img img, .fam-img svg { display: block; width: 100%; height: auto; }
 .fam-img svg { position: absolute; inset: 0; }
 .fl { stroke-dasharray: .01 14.275; animation: fam-flow 1.1s linear infinite; }
@@ -376,12 +376,12 @@ footer { background: #15241B; color: #B9C6B6; padding: 36px 0 44px; font-size: 1
     <div class="fam-img"><img data-img="familj" alt="" data-alt="alt21" width="1500" height="1180">
       <!-- ljuset mellan telefonerna: punkterna glider hela tiden, stilla för den som har valt minskad rörelse -->
       <svg viewBox="0 0 1500 1180" aria-hidden="true">
-        <defs><linearGradient id="fg" gradientUnits="userSpaceOnUse" x1="622" y1="0" x2="878" y2="0"><stop offset="0" stop-color="#FFE3A0" stop-opacity="0"/><stop offset=".08" stop-color="#FFE3A0"/><stop offset=".92" stop-color="#FFE3A0"/><stop offset="1" stop-color="#FFE3A0" stop-opacity="0"/></linearGradient>
-        <path id="fb" pathLength="100" d="M622 392C648 296 694 262 750 262C806 262 852 296 872 392"/></defs>
+        <defs><linearGradient id="fg" gradientUnits="userSpaceOnUse" x1="580" y1="0" x2="914" y2="0"><stop offset="0" stop-color="#FFE3A0" stop-opacity="0"/><stop offset=".08" stop-color="#FFE3A0"/><stop offset=".92" stop-color="#FFE3A0"/><stop offset="1" stop-color="#FFE3A0" stop-opacity="0"/></linearGradient>
+        <path id="fb" pathLength="100" d="M580 396C612 300 672 262 750 262C828 262 888 300 914 396"/></defs>
         <g fill="none" stroke="url(#fg)" stroke-linecap="round">
-          <use href="#fb" stroke-width="34" opacity=".10"/><use href="#fb" stroke-width="18" opacity=".16"/><use href="#fb" stroke-width="4" opacity=".7"/>
-          <path class="fl" pathLength="100" d="M622 392C648 296 694 262 750 262C806 262 852 296 872 392" stroke-width="32" opacity=".28"/>
-          <path class="fl" pathLength="100" d="M622 392C648 296 694 262 750 262C806 262 852 296 872 392" stroke-width="15"/>
+          <use href="#fb" stroke-width="34" opacity=".10"/><use href="#fb" stroke-width="18" opacity=".16"/><use href="#fb" stroke-width="5" opacity=".7"/>
+          <path class="fl" pathLength="100" d="M580 396C612 300 672 262 750 262C828 262 888 300 914 396" stroke-width="46" opacity=".28"/>
+          <path class="fl" pathLength="100" d="M580 396C612 300 672 262 750 262C828 262 888 300 914 396" stroke-width="23"/>
         </g>
         <circle cx="750" cy="262" r="46" fill="#141A12" stroke="#F0B53C" stroke-width="4"/>
         <g transform="translate(750 262) scale(.92)"><g class="fs" fill="none" stroke="#F6C657" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M21.500 -6.500A22.500 22.500 0 0 0 -17 -14.500L-22.500 -9M-22.500 -21.500V-9H-10M-21.500 6.500A22.500 22.500 0 0 0 17 14.500L22.500 9M22.500 21.500V9H10"/></g></g>
