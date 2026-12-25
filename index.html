@@ -147,6 +147,7 @@ a.store small { opacity: .9; }
 .f-media.shot img, .f-media.pair img { display: block; width: 100%; height: auto; border: 1px solid #2B3954; box-shadow: 0 18px 44px rgba(8, 15, 10, .28); background: #111827; }
 .f-media.pair { width: min(560px, 100%); display: flex; align-items: center; gap: 14px; }
 .f-media.pair img { width: calc(50% - 26px); flex: none; }
+.f-media.pair.two img { width: calc(50% - 7px); }
 .f-arrow { flex: none; width: 38px; height: 38px; border-radius: 50%; background: #D4A93C; display: grid; place-items: center; box-shadow: 0 6px 16px rgba(8, 15, 10, .25); }
 .f-arrow svg { width: 20px; height: 20px; fill: none; stroke: #1B241D; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
 .f-media.duo { width: min(400px, 100%); display: flex; align-items: flex-start; }
@@ -154,6 +155,7 @@ a.store small { opacity: .9; }
 .duo .phone + .phone { margin-left: -28%; margin-top: 16%; position: relative; z-index: 1; }
 .f-text h3 { color: var(--forest); }
 .f-text p { margin-top: 16px; color: var(--mute); max-width: 32em; }
+.f-text .f-note { font-size: .92em; }
 .f-text ul { margin: 20px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
 .f-text li { position: relative; padding-left: 32px; }
 .f-text li::before { content: ""; position: absolute; left: 0; top: .32em; width: 18px; height: 18px; border-radius: 5px; background: var(--moss) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23F1E3A4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 14px no-repeat; }
@@ -240,6 +242,7 @@ footer { background: #15241B; color: #B9C6B6; padding: 36px 0 44px; font-size: 1
   .f-media.shot { width: min(330px, 86%); }
   .f-media.pair { width: 100%; gap: 8px; }
   .f-media.pair img { width: calc(50% - 21px); }
+  .f-media.pair.two img { width: calc(50% - 4px); }
   .f-arrow { width: 30px; height: 30px; }
   .plan-grid { grid-template-columns: 1fr; }
   .gallery { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 88%; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 14px; scrollbar-width: none; }
@@ -329,6 +332,33 @@ footer { background: #15241B; color: #B9C6B6; padding: 36px 0 44px; font-size: 1
 
 <section class="features" aria-label="Funktioner" data-al="features">
   <div class="wrap">
+    <article class="feature">
+      <div class="f-media pair"><img data-img="s-synk" alt="" data-alt="alt21" loading="lazy"><span class="f-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><img data-img="s-synk2" alt="" data-alt="alt22" loading="lazy"></div>
+      <div class="f-text">
+        <h3 data-t="f9_h"></h3>
+        <p data-t="f9_p"></p>
+        <ul>
+          <li data-t="f9_1"></li>
+          <li data-t="f9_2"></li>
+          <li data-t="f9_3"></li>
+          <li data-t="f9_4"></li>
+        </ul>
+      </div>
+    </article>
+    <article class="feature">
+      <div class="f-media pair two"><img data-img="s-plats" alt="" data-alt="alt23" loading="lazy"><img data-img="s-steg" alt="" data-alt="alt24" loading="lazy"></div>
+      <div class="f-text">
+        <h3 data-t="f10_h"></h3>
+        <p data-t="f10_p"></p>
+        <ul>
+          <li data-t="f10_1"></li>
+          <li data-t="f10_2"></li>
+          <li data-t="f10_3"></li>
+          <li data-t="f10_4"></li>
+        </ul>
+        <p class="f-note" data-t="f10_n"></p>
+      </div>
+    </article>
     <article class="feature">
       <div class="f-media shot"><img data-img="s-dagar" alt="" data-alt="alt6" loading="lazy"></div>
       <div class="f-text">
@@ -504,6 +534,7 @@ footer { background: #15241B; color: #B9C6B6; padding: 36px 0 44px; font-size: 1
           <li data-t="free_4">Påminnelser och säkerhetskopia</li>
           <li data-t="free_5">11 språk</li>
           <li data-t="free_6">Mål i dagar för hur länge lagret ska räcka</li>
+          <li data-t="free_7">Familjesynk</li>
         </ul>
       </div>
       <div class="plan">
@@ -612,13 +643,19 @@ var T = {
     f4_h: "Krisberedskap, även när nätet är nere",
     f4_p: "Välj ditt land så visas länkar till rätt myndigheter. Spara deras råd som PDF, bilder eller egen text, så finns det kvar i telefonen även utan mobilnät.",
     f4_1: "Länkar till ditt lands myndigheter för krisberedskap", f4_2: "Ladda upp PDF och bilder eller skriv egen text",
+    f9_h: "Familjesynk: samma lager i hela familjens telefoner", f9_p: "En handlar, en annan packar väskan, och alla ser vad ni har hemma. På samma wifi synkar telefonerna direkt med varandra, även när internet ligger nere.",
+    f9_1: "Fungerar mellan Android och iPhone", f9_2: "Inget konto och ingen server, allt är krypterat med er familjekod", f9_3: "Du ser vad som är nytt innan det läggs in", f9_4: "Gratis för alla, och du väljer själv vad som delas",
+    f10_h: "När det är svårt att tänka klart", f10_p: "Under press glömmer man lätt även det självklara. Var ligger ficklampan? Var skulle vi träffas? Vem ringer vi? Bestäm det en lugn dag och lägg in det i appen. Då har hela familjen svaren i sina egna telefoner, även barnen, och ingen behöver minnas allt själv.",
+    f10_1: "Mötesplatser med bild och vad ni gör om någon dröjer", f10_2: "Telefonnummer till familjen, farmor och grannen", f10_3: "Egna instruktioner steg för steg (Pro): vad ni gör och var sakerna ligger", f10_4: "Går att läsa även utan internet",
+    f10_n: "Instruktionerna ligger i Krisberedskap. Slå på den i Familjesynk om de ska följa med till de andra. Skriv också de viktigaste numren på papper, om telefonen laddar ur. Vid akut fara, ring 112.",
+    alt21: "Familjesynk i appen med en telefon i närheten och knappen Synka", alt22: "Det som är nytt från en annan i familjen, innan det läggs in", alt23: "En mötesplats i appen med karta och beskrivning", alt24: "En egen instruktion i fyra steg för strömavbrott", free_7: "Familjesynk",
     langs_h: "Finns på 11 språk", langs_p: "Välj språk i appens inställningar. Hela appen byter språk, även hjälptexterna.",
     insp_h: "Bilder och inspiration", insp_p: "Lager, väskor och utrustning. Titta in i galleriet.", insp_mer: "Se hela galleriet", galleri: "Galleri", film: "Film",
     priv_h: "Helt offline. Ditt lager stannar hos dig.",
-    priv_lead: "Ditt förråd, dina vapen, dina samlingsplatser och din familjs uppgifter är ingen annans sak. Därför finns allt bara i din telefon och ingen annanstans.",
+    priv_lead: "Ditt förråd, dina vapen, dina samlingsplatser och din familjs uppgifter är ingen annans sak. Därför stannar allt i din telefon, om du inte själv väljer att dela det med din familj.",
     o1_b: "Ingen server, inget konto",
     o1_s: "Det finns ingen databas hos oss och ingen inloggning. Vi kan inte se vad du har, även om någon skulle fråga.",
-    o2_b: "Appen skickar ingenting",
+    o2_b: "Appen skickar ingenting till oss",
     o2_s: "Ingen statistik, ingen spårning, ingen reklam och ingen plats. Det som skrivs in lämnar aldrig telefonen av sig själv.",
     o3_b: "Fungerar i flygläge",
     o3_s: "Utan mobilnät, utan wifi, när nätet ligger nere. Allt du lagt in finns kvar och går att använda.",
@@ -629,7 +666,7 @@ var T = {
     o6_b: "Säkerhetskopian styr du själv",
     o6_s: "Du gör en fil och bestämmer själv var den ska ligga, till exempel på ett USB-minne i kassaskåpet. Med Pro kan den låsas med lösenord.",
     hon_b: "Det enda som använder nätet",
-    hon_p: "Köp av Pro sköts av Google Play eller App Store, och länkarna till myndigheternas sidor öppnas i webbläsaren när du själv trycker på dem. Ingenting av ditt lager följer med.",
+    hon_p: "Köp av Pro sköts av Google Play eller App Store, och länkarna till myndigheternas sidor öppnas i webbläsaren när du själv trycker på dem. Ingenting av ditt lager följer med. Familjesynk skickar krypterat direkt mellan era telefoner på samma wifi, inte via internet.",
     plans_h: "Gratis att börja, Pro när lagret växer",
     plans_intro: "Gratisversionen räcker för ett mindre lager. Pro låser upp allt med ett engångsköp, utan prenumeration.",
     free_h: "Gratis", free_p: "0 kr",
@@ -687,13 +724,19 @@ var T = {
     f4_h: "Crisis preparedness, even when the network is down",
     f4_p: "Choose your country and the app shows links to the right authorities. Save their advice as PDF, pictures or your own text, so it stays on your phone even without mobile coverage.",
     f4_1: "Links to your country's authorities for preparedness", f4_2: "Upload PDF and pictures or write your own text",
+    f9_h: "Family Sync: the same stock on the whole family's phones", f9_p: "One shops, another packs the bag, and everyone sees what you have at home. On the same wifi the phones sync directly with each other, even when the internet is down.",
+    f9_1: "Works between Android and iPhone", f9_2: "No account and no server, everything is encrypted with your family code", f9_3: "You see what is new before it is added", f9_4: "Free for everyone, and you choose what to share",
+    f10_h: "When it is hard to think clearly", f10_p: "Under pressure it is easy to forget even the obvious. Where is the flashlight? Where were we going to meet? Who do we call? Decide on a calm day and put it in the app. Then the whole family has the answers on their own phones, the children too, and nobody has to remember everything alone.",
+    f10_1: "Meeting points with a picture and what to do if someone is late", f10_2: "Phone numbers for the family, Grandma and the neighbour", f10_3: "Your own step by step instructions (Pro): what to do and where things are", f10_4: "Readable without internet",
+    f10_n: "The instructions are in Crisis preparedness. Turn it on in Family Sync if you want the others to get them. Write the most important numbers on paper too, in case the phone runs out of battery. In an emergency, call your local emergency number.",
+    alt21: "Family Sync in the app with a phone nearby and the Sync button", alt22: "What is new from someone else in the family, before it is added", alt23: "A meeting point in the app with a map and a description", alt24: "Your own four step instruction for a power cut", free_7: "Family Sync",
     langs_h: "Available in 11 languages", langs_p: "Choose the language in the app settings. The whole app switches, including the help texts.",
     insp_h: "Pictures and inspiration", insp_p: "Stockpiles, bags and gear. Take a look in the gallery.", insp_mer: "See the whole gallery", galleri: "Gallery", film: "Video",
     priv_h: "Fully offline. Your stock stays with you.",
-    priv_lead: "Your supplies, your firearms, your meeting points and your family's details are nobody else's business. That is why everything lives on your phone and nowhere else.",
+    priv_lead: "Your supplies, your firearms, your meeting points and your family's details are nobody else's business. That is why everything stays on your phone, unless you choose to share it with your family.",
     o1_b: "No server, no account",
     o1_s: "There is no database on our side and no sign in. We can't see what you have, even if someone asked.",
-    o2_b: "The app sends nothing",
+    o2_b: "The app sends us nothing",
     o2_s: "No statistics, no tracking, no ads and no location. What you enter never leaves the phone on its own.",
     o3_b: "Works in flight mode",
     o3_s: "No mobile network, no wifi, the grid is down. Everything you added is still there and usable.",
@@ -704,7 +747,7 @@ var T = {
     o6_b: "You control the backup",
     o6_s: "You make a file and decide where it goes, for example a USB stick in the safe. With Pro it can be locked with a password.",
     hon_b: "The only things that use the internet",
-    hon_p: "Buying Pro is handled by Google Play or the App Store, and links to official websites open in your browser when you tap them. Nothing from your stock goes with them.",
+    hon_p: "Buying Pro is handled by Google Play or the App Store, and links to official websites open in your browser when you tap them. Nothing from your stock goes with them. Family Sync sends encrypted data directly between your phones on the same wifi, not over the internet.",
     plans_h: "Free to start, Pro when your stock grows",
     plans_intro: "The free version is enough for a smaller stock. Pro unlocks everything with a one time purchase, no subscription.",
     free_h: "Free", free_p: "No cost",
