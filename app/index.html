@@ -6,6 +6,7 @@
 <meta name="robots" content="noindex">
 <title>Prepper Stock</title>
 <link rel="icon" href="/img/ikon-192.png">
+<script src="/appstore.js"></script>
 <script>
 /* ===== Ändra här =====
    IOS_LIVE: sätt till true när Apple har godkänt appen.
@@ -17,6 +18,7 @@ var IOS_LIVE = true;
 var CMP = ((location.search.match(/[?&]c=([a-z0-9-]{1,30})/i) || [])[1] || "app").toLowerCase();
 PLAY_URL += "&referrer=" + encodeURIComponent("utm_source=prepperstock.se&utm_medium=web&utm_campaign=" + CMP);
 APPSTORE_URL += "?pt=129650798&ct=" + CMP + "&mt=8";
+if (window.psAppStore) APPSTORE_URL = psAppStore(APPSTORE_URL, "");
 
 var ua = navigator.userAgent || "";
 var isAndroid = /Android/i.test(ua);

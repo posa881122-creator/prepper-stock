@@ -789,6 +789,7 @@ footer { background: #050504; color: var(--mute); }
   </div>
 </footer>
 
+<script src="/appstore.js"></script>
 <script>
 /* ===== Ändra här när appen finns i butikerna =====
    PLAY_LIVE: sätt till true när appen är släppt för alla i Google Play.
@@ -1024,7 +1025,7 @@ function render() {
   });
   document.querySelectorAll("[data-fg]").forEach(function (a) { var f = "img/funktionsgrafik-" + lang + ".jpg"; a.href = f; a.querySelector("img").src = f; });
   var html = store(PLAY_URL, PLAY_LIVE, ICON_PLAY, t.play_soon_s, t.play_s, "Google Play") +
-             store(APPSTORE_URL, !!APPSTORE_URL, ICON_APPLE, t.ios_soon_s, t.ios_s, "App Store");
+             store(window.psAppStore ? psAppStore(APPSTORE_URL, lang) : APPSTORE_URL, !!APPSTORE_URL, ICON_APPLE, t.ios_soon_s, t.ios_s, "App Store");
   document.querySelectorAll("[data-stores]").forEach(function (el) { el.innerHTML = html; });
   var note = document.querySelector('[data-t="note"]'); if (note) note.textContent = PLAY_LIVE ? t.note_live : t.note;
   var dl = document.querySelector('[data-t="dl_p"]'); if (dl) dl.textContent = APPSTORE_URL ? t.dl_p_both : t.dl_p;
