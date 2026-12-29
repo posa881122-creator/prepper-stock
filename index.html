@@ -394,9 +394,40 @@ footer { background: #050504; color: var(--mute); }
 .priv-box p { margin: 0; max-width: 46em; color: #DCCFB2; }
 .priv-box a { color: #E5B24A; }
 @media (max-width: 640px) { .priv { padding-bottom: 56px; } .priv-box { grid-template-columns: 1fr; gap: 16px; padding: 28px 24px; } .priv-box svg { width: 56px; height: 56px; } }
+
+/* menyn överst, samma på alla sidor */
+.sidmeny.sidmeny { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 clamp(12px, 3.4vw, 26px); margin: 0; padding: 6px 10px; background: #1C1507; border-bottom: 1px solid #51421F; font: 600 15px/1.3 "Barlow", system-ui, sans-serif; position: relative; z-index: 5; }
+.sidmeny.sidmeny a { color: #F4ECDD; text-decoration: none; padding: 9px 2px; border: 0; border-radius: 0; background: none; }
+.sidmeny.sidmeny a:hover, .sidmeny.sidmeny a[aria-current] { color: #E5B24A; text-decoration: underline; text-underline-offset: 5px; }
+.guide-cta .gt { display: inline-block; font: 600 14px/1 var(--body); background: #171004; color: #E5B24A; border-radius: 999px; padding: 7px 14px; margin-bottom: 12px; }
+.guide-cta b { text-wrap: balance; }
 </style>
 </head>
 <body>
+<nav class="sidmeny" aria-label="Meny">
+  <a href="/" data-sv="Startsidan" data-en="Home">Startsidan</a>
+  <a href="/guide/" data-sv="Guide" data-en="Guide" data-hsv="/guide/" data-hen="/guide/en/">Guide</a>
+  <a href="/galleri/" data-sv="Galleri" data-en="Gallery">Galleri</a>
+  <a href="/partners/" data-sv="Partners" data-en="Partners">Partners</a>
+  <a href="/privacy/" data-sv="Integritet" data-en="Privacy">Integritet</a>
+</nav>
+<script>
+/* Menyn överst följer sidans språk */
+(function () {
+  var n = document.querySelector(".sidmeny"), h = document.documentElement, fast = false;
+  function rita() {
+    var l = h.lang === "sv" ? "sv" : "en", s = null;
+    if (fast) { try { s = localStorage.getItem("ps-lang"); } catch (x) {} l = s === "sv" || s === "en" ? s : /^sv/i.test(navigator.language || "") ? "sv" : "en"; }
+    n.querySelectorAll("a").forEach(function (a) {
+      a.textContent = a.getAttribute("data-" + l);
+      if (a.hasAttribute("data-h" + l)) a.setAttribute("href", a.getAttribute("data-h" + l));
+      if (a.getAttribute("href") === location.pathname) a.setAttribute("aria-current", "page");
+    });
+  }
+  rita(); if (!fast) new MutationObserver(rita).observe(h, { attributes: true, attributeFilter: ["lang"] });
+})();
+</script>
+
 
 <header class="top">
   <svg class="himmel" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><g fill="#CFC8B6"><circle cx="60" cy="110" r="1.5"/><circle cx="190" cy="330" r="1.3"/><circle cx="110" cy="480" r="1.6"/><circle cx="420" cy="96" r="1.4"/><circle cx="700" cy="84" r="1.6"/><circle cx="820" cy="330" r="1.7"/><circle cx="790" cy="470" r="1.3"/><circle cx="860" cy="400" r="1.2"/><circle cx="1000" cy="90" r="1.4"/><circle cx="1330" cy="300" r="1.6"/><circle cx="1390" cy="130" r="1.3"/><circle cx="1290" cy="440" r="1.4"/><circle cx="1400" cy="520" r="1.5"/><circle cx="60" cy="250" r="1.2"/></g><path transform="translate(-60 22)" d="M842 306a40 40 0 1 0 34 60 34 34 0 0 1-34-60z" fill="#EDE6D2"/></svg>
@@ -461,7 +492,7 @@ footer { background: #050504; color: var(--mute); }
           </div>
         </div>
       </div>
-      <a class="guide-cta" id="guide-cta" href="guide/"><span><b>Ny som prepper? Börja här.</b><small>Testa hur förberedd du är, få en inköpslista för ert hushåll och lär dig ordna vatten, mat och värme utan el. Även för dig som redan har kommit igång.</small></span><span class="arr" aria-hidden="true">→</span></a>
+      <a class="guide-cta" id="guide-cta" href="guide/"><span><i class="gt">Guide</i><b>Ny som prepper? Börja här.</b><small>Testa hur förberedd du är, få en inköpslista för ert hushåll och lär dig ordna vatten, mat och värme utan el. Även för dig som redan har kommit igång.</small></span><span class="arr" aria-hidden="true">→</span></a>
     </div>
     <div class="results" aria-live="polite">
       <div class="res"><div class="num" id="r-water">42</div><div class="what"><b data-t="water">liter dricksvatten</b><span data-t="water_s">3 liter per person och dygn</span></div></div>
@@ -977,8 +1008,8 @@ function render() {
   document.documentElement.lang = lang;
   var gc = document.getElementById("guide-cta"), gf = document.getElementById("guide-foot");
   if (gc) gc.innerHTML = lang === "sv"
-    ? '<span><b>Ny som prepper? Börja här.</b><small>Testa hur förberedd du är, få en inköpslista för ert hushåll och lär dig ordna vatten, mat och värme utan el. Även för dig som redan har kommit igång.</small></span><span class="arr" aria-hidden="true">→</span>'
-    : '<span><b>New to prepping? Start here.</b><small>Test how prepared you are, get a shopping list for your household and learn to sort out water, food and heat without power. For experienced preppers too.</small></span><span class="arr" aria-hidden="true">→</span>';
+    ? '<span><i class="gt">Guide</i><b>Ny som prepper? Börja här.</b><small>Testa hur förberedd du är, få en inköpslista för ert hushåll och lär dig ordna vatten, mat och värme utan el. Även för dig som redan har kommit igång.</small></span><span class="arr" aria-hidden="true">→</span>'
+    : '<span><i class="gt">Guide</i><b>New to prepping? Start here.</b><small>Test how prepared you are, get a shopping list for your household and learn to sort out water, food and heat without power. For experienced preppers too.</small></span><span class="arr" aria-hidden="true">→</span>';
   if (gf) { gf.textContent = lang === "sv" ? "Guide: Börja preppa" : "Guide: Start prepping"; gf.href = lang === "sv" ? "guide/" : "guide/en/"; }
   document.querySelectorAll("a.ig:not(.tt)").forEach(function (a) { var u = lang === "sv" ? "prepperstock.app" : "prepperstock.global"; a.href = "https://www.instagram.com/" + u + "/"; a.setAttribute("aria-label", "Instagram: " + u); });
   document.title = t.title;
