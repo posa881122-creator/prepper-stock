@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Prepper Stock: hela beredskapslagret i fickan</title>
 <meta name="description" content="Håll koll på mat, vatten, väskor och viktiga papper. Se vad som snart går ut och hur länge lagret räcker. Fungerar helt utan nät.">
-<meta name="theme-color" content="#0B1F22">
+<meta name="theme-color" content="#0A0907">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Prepper Stock: hela beredskapslagret i fickan">
 <meta property="og:description" content="Mat, vatten, väskor och viktiga papper i en app. Se vad som går ut och hur länge lagret räcker. Fungerar utan nät.">
@@ -25,14 +25,15 @@
 @font-face { font-family: "Barlow"; src: url(fonts/Barlow-SemiBold.woff) format("woff"); font-weight: 600; font-display: swap; }
 
 :root {
-  --forest: #112825;   /* natt, mörka ytor */
-  --moss: #2C5A52;     /* skymning, kanter och knappar */
-  --brass: #FFC65C;    /* lampsken, siffror och knappar */
-  --straw: #EAF3EE;    /* rubriker och text på mörkt */
-  --lichen: #D3E6DE;   /* ljus brödtext */
-  --coal: #14211E;     /* text på lampsken */
-  --mute: #B3CBC1;     /* dämpad text på mörkt */
-  --night: #0A1614;    /* sidans botten */
+  --forest: #14120E;   /* svart yta */
+  --moss: #3A3426;     /* kanter och små knappar */
+  --brass: #E5B24A;    /* guld */
+  --straw: #F6F0E1;    /* rubriker */
+  --lichen: #D2CAB8;   /* brödtext */
+  --coal: #14100A;     /* text på guld */
+  --mute: #ADA593;     /* dämpad text */
+  --night: #0A0907;    /* sidans botten */
+  --linje: rgba(229, 178, 74, .2);
   --display: "Barlow Condensed", "Arial Narrow", sans-serif;
   --body: "Barlow", system-ui, sans-serif;
   --wrap: 1120px;
@@ -293,72 +294,78 @@ footer { background: #15241B; color: #B9C6B6; padding: 36px 0 44px; font-size: 1
 .rull.drar { cursor: grabbing; }
 .rull img.meny { position: absolute; left: 0; bottom: 0; will-change: auto; }
 
-/* ===== NY STIL 29 dec 2026: natt med ett tänt fönster. Placeringen är densamma som förut ===== */
+/* ===== NY STIL 29 dec 2026: svart och guld, ett tänt fönster. Placeringen är densamma som förut ===== */
 body { background: var(--night); color: var(--lichen); }
 h2, .f-text h3, .langs h2, .private h2, .download h2, .calc h2 { color: var(--straw); }
-.top { position: relative; background: linear-gradient(#0B1F22, #2C5A52); overflow: hidden; }
+.top { position: relative; background: linear-gradient(#070808, #10110F 45%, #2A2415); overflow: hidden; }
 .top > .wrap { position: relative; }
 .stad { position: absolute; left: 0; right: 0; bottom: 0; height: 430px; width: 100%; }
 .himmel { position: absolute; left: 0; top: 0; width: 100%; height: 620px; }
-.ig, .lang { border-color: rgba(234, 243, 238, .28); }
-.ig:hover, .lang button[aria-pressed="true"] { background: rgba(234, 243, 238, .16); }
-.news-box { border: 0; border-radius: 20px; background: rgba(6, 18, 17, .5); padding: 20px 24px; }
+.ig, .lang { border: 1px solid rgba(246, 240, 225, .24); }
+.ig:hover, .lang button[aria-pressed="true"] { background: rgba(246, 240, 225, .13); }
+.news-box { border: 1px solid var(--linje); border-radius: 16px; background: rgba(10, 9, 7, .72); padding: 20px 24px; }
 .hero { padding-bottom: 150px; }
 .hero h1 { color: #fff; }
 .note { color: var(--lichen); }
-.qr { background: rgba(6, 18, 17, .72); color: var(--straw); border-radius: 20px; }
-.qr img { background: #fff; border-radius: 10px; padding: 6px; }
+.qr { background: rgba(10, 9, 7, .82); border: 1px solid var(--linje); color: var(--straw); border-radius: 16px; }
+.qr img { background: #fff; border-radius: 8px; padding: 6px; }
 .qr strong { color: var(--straw); text-transform: none; letter-spacing: 0; font-size: 23px; }
 .qr span { color: var(--lichen); }
-.rull { border: 10px solid #050B0A; border-radius: 48px; background: #170A2B; box-shadow: 0 0 90px rgba(255, 198, 92, .3), 0 24px 60px rgba(0, 0, 0, .45); }
+.rull { border: 9px solid #000; border-radius: 48px; background: #0B0906; box-shadow: 0 0 0 1.5px #6B5A32, 0 0 110px rgba(229, 178, 74, .26), 0 30px 70px rgba(0, 0, 0, .7); }
 
-.calc { background: var(--night); padding: 88px 0 96px; }
-.stepper, .seg { border: 0; background: #16332F; border-radius: 16px; }
-.stepper button:hover, .seg button:hover { background: #1F463F; }
+.calc { background: var(--night); padding: 96px 0 104px; }
+.stepper, .seg { border: 1px solid var(--linje); background: #14120E; border-radius: 14px; }
+.stepper button:hover, .seg button:hover { background: #262117; }
 .seg button[aria-pressed="true"] { background: var(--brass); color: var(--coal); }
-.guide-cta { border-radius: 20px; padding: 22px 24px; }
+.guide-cta { border-radius: 16px; padding: 22px 24px; }
 .guide-cta b { font-size: 27px; }
-.results { gap: 14px; }
-.res { background: #112825; border: 0; border-radius: 24px; padding: 22px 28px; align-items: center; }
-.res .num { font-size: clamp(56px, 7vw, 92px); }
+.results { gap: 0; border-top: 1px solid var(--linje); }
+.res { border-bottom: 1px solid var(--linje); padding: 26px 0; align-items: center; }
+.res:last-of-type { border-bottom: 1px solid var(--linje); }
+.res .num { font-size: clamp(64px, 8.4vw, 112px); }
 .fine { color: var(--mute); }
 
-.famband { background: #112825; }
-.famband h2 { text-transform: none; font-size: clamp(60px, 8vw, 108px); }
-.famband h2 .ut { color: var(--brass); -webkit-text-stroke: 0; }
+/* Familjesynk: tillbaka till det svarta bandet med konturrubriken (Poles 29 dec) */
+.famband { background: radial-gradient(60% 70% at 72% 62%, #241B09, transparent), #000; border-block: 1px solid var(--linje); padding-top: 104px; }
+.famband h2 .ut { -webkit-text-stroke-color: var(--brass); }
 .fam-tag span { background: var(--brass); color: var(--coal); }
 .fam-tag span + span { color: var(--brass); box-shadow: inset 0 0 0 1.5px var(--brass); }
 .famband .fam-text p + p { color: var(--lichen); }
 .famband li::before { background: var(--brass); }
 
-.feature { padding: 48px 0; }
-.f-media.shot, .f-media.pair, .f-media.pair.two { box-sizing: border-box; border-radius: 32px; overflow: hidden; background: radial-gradient(circle at 50% 105%, rgba(255, 198, 92, .34), transparent 62%), #16332F; }
+/* appens bilder: varje bild har sitt eget tema och ljuset bakom telefonen har temats färger */
+.feature { padding: 52px 0; --a: #563F20; --b: #3A2B16; }
+.feature:nth-child(2) { --a: #7A3A12; --b: #4A220A; }
+.feature:nth-child(3), .feature:nth-child(9) { --a: #45561C; --b: #26300F; }
+.feature:nth-child(4), .feature:nth-child(7) { --a: #7A3A08; --b: #2C3A46; }
+.feature:nth-child(5), .feature:nth-child(8) { --a: #72260F; --b: #37451B; }
+.feature:nth-child(6) { --a: #7A230D; --b: #0C4672; }
+.f-media.shot, .f-media.pair, .f-media.pair.two { box-sizing: border-box; border-radius: 24px; overflow: hidden; box-shadow: inset 0 0 0 1px rgba(246, 240, 225, .1); background: radial-gradient(90% 75% at 100% 0, var(--a), transparent 72%), radial-gradient(90% 75% at 0 100%, var(--b), transparent 72%), #0D0C0A; }
 .f-media.shot { width: min(500px, 100%); height: 560px; padding: 48px 0 0; }
 .f-media.shot img { width: 316px; max-width: 78%; margin: 0 auto; }
 .f-media.pair, .f-media.pair.two { width: 100%; height: auto; padding: 44px 28px; align-items: center; justify-content: center; }
-.f-media.shot img, .f-media.pair img { border: 7px solid #050B0A; border-radius: 34px; background: #170A2B; box-shadow: 0 18px 44px rgba(0, 0, 0, .4); }
+.f-media.shot img, .f-media.pair img { border: 7px solid #000; border-radius: 34px; background: #0B0906; box-shadow: 0 0 0 1px rgba(246, 240, 225, .2), 0 22px 50px rgba(0, 0, 0, .6); }
 .f-arrow { background: var(--brass); align-self: center; }
 .f-arrow svg { stroke: var(--coal); }
 .f-text li::before { background-color: var(--moss); }
 
-.lang-list li { background: #16332F; border: 0; color: var(--straw); }
+.lang-list li { background: none; border: 1px solid rgba(246, 240, 225, .24); color: var(--straw); }
 .insp { padding-top: 24px; }
-.insp-grid a { background: #16332F; border-radius: 18px; }
+.insp-grid a { background: #14120E; border-radius: 14px; }
 .mer { background: var(--brass); color: var(--coal); }
 .mer:hover { background: #fff; }
-.private { margin-top: 96px; padding: 96px 0; }
-.fact { border-color: rgba(234, 243, 238, .13); }
-.honest { border: 0; background: #16332F; border-radius: 24px; padding: 28px 30px; }
+.private { margin-top: 104px; padding: 104px 0; border-block: 1px solid var(--linje); }
+.fact { border-color: rgba(246, 240, 225, .12); }
+.honest { border: 1px solid var(--linje); background: #0A0907; border-radius: 18px; padding: 28px 30px; }
 .plan-grid { border: 0; border-radius: 0; gap: 18px; overflow: visible; }
-.plan { background: #112825; color: var(--lichen); border-radius: 28px; padding: 36px 34px 40px; }
+.plan { background: #14120E; color: var(--lichen); border: 1px solid rgba(246, 240, 225, .12); border-radius: 20px; padding: 36px 34px 40px; }
 .plan h3 { color: var(--straw); }
 .plan li::marker { color: var(--brass); }
-.plan + .plan { background: var(--brass); color: var(--coal); }
-.plan + .plan h3, .plan + .plan li::marker { color: var(--coal); }
+.plan + .plan { background: radial-gradient(90% 80% at 100% 0, #3A2A08, transparent 75%), #14100A; border: 1.5px solid var(--brass); color: var(--straw); }
 .share { background: var(--night); padding-top: 0; }
-.gallery a, .wide { border-radius: 24px; box-shadow: none; }
-.download { background: linear-gradient(#112825, #1F463F); }
-footer { background: #071110; color: var(--mute); }
+.gallery a, .wide { border-radius: 18px; box-shadow: inset 0 0 0 1px var(--linje); }
+.download { background: radial-gradient(60% 120% at 50% 110%, #3A2A08, transparent), #0D0C0A; border-top: 1px solid var(--linje); }
+footer { background: #050504; color: var(--mute); }
 @media (max-width: 860px) {
   .hero { padding-bottom: 190px; }
   .stad { height: 300px; }
@@ -367,9 +374,10 @@ footer { background: #071110; color: var(--mute); }
   .f-media.shot { width: 100%; height: 470px; padding-top: 32px; }
   .f-media.shot img { width: 270px; }
   .f-media.pair, .f-media.pair.two { height: auto; padding: 24px 14px; gap: 8px; }
+  .famband { padding-top: 64px; }
   .f-media.pair img { border-width: 5px; border-radius: 24px; }
   .f-arrow { margin-top: 0; }
-  .res { padding: 18px 20px; column-gap: 16px; }
+  .res { padding: 18px 0; column-gap: 16px; }
   .private { margin-top: 64px; padding: 64px 0; }
   .calc { padding: 64px 0; }
 }
@@ -378,14 +386,14 @@ footer { background: #071110; color: var(--mute); }
 <body>
 
 <header class="top">
-  <svg class="himmel" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><g fill="#D7EBE4"><circle cx="60" cy="110" r="1.5"/><circle cx="190" cy="330" r="1.3"/><circle cx="110" cy="480" r="1.6"/><circle cx="420" cy="96" r="1.4"/><circle cx="700" cy="84" r="1.6"/><circle cx="820" cy="330" r="1.7"/><circle cx="790" cy="470" r="1.3"/><circle cx="860" cy="400" r="1.2"/><circle cx="1000" cy="90" r="1.4"/><circle cx="1330" cy="300" r="1.6"/><circle cx="1390" cy="130" r="1.3"/><circle cx="1290" cy="440" r="1.4"/><circle cx="1400" cy="520" r="1.5"/><circle cx="60" cy="250" r="1.2"/></g><path transform="translate(-60 22)" d="M842 306a40 40 0 1 0 34 60 34 34 0 0 1-34-60z" fill="#E8EFE2"/></svg>
+  <svg class="himmel" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><g fill="#CFC8B6"><circle cx="60" cy="110" r="1.5"/><circle cx="190" cy="330" r="1.3"/><circle cx="110" cy="480" r="1.6"/><circle cx="420" cy="96" r="1.4"/><circle cx="700" cy="84" r="1.6"/><circle cx="820" cy="330" r="1.7"/><circle cx="790" cy="470" r="1.3"/><circle cx="860" cy="400" r="1.2"/><circle cx="1000" cy="90" r="1.4"/><circle cx="1330" cy="300" r="1.6"/><circle cx="1390" cy="130" r="1.3"/><circle cx="1290" cy="440" r="1.4"/><circle cx="1400" cy="520" r="1.5"/><circle cx="60" cy="250" r="1.2"/></g><path transform="translate(-60 22)" d="M842 306a40 40 0 1 0 34 60 34 34 0 0 1-34-60z" fill="#EDE6D2"/></svg>
   <svg class="stad" viewBox="0 0 1440 430" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <defs><radialGradient id="sken"><stop offset="0" stop-color="#FFC65C" stop-opacity=".6"/><stop offset="1" stop-color="#FFC65C" stop-opacity="0"/></radialGradient></defs>
-    <path d="M0 190C180 110 340 160 500 135C700 105 850 190 1030 150C1190 112 1320 160 1440 130V430H0Z" fill="#1F463F"/>
-    <path d="M0 430V240H80V200L170 160L260 200V260H340V180H450V290H530V240L610 200L690 240V300H780V200H900V290H970V250L1060 205L1150 250V300H1230V210H1340V280H1440V430Z" fill="#112825"/>
-    <g fill="#1B3A35"><path d="M108 240h30v38h-30zM200 240h30v38h-30zM362 210h24v30h-24zM404 210h24v30h-24zM362 258h24v30h-24zM802 230h26v32h-26zM852 230h26v32h-26zM802 282h26v32h-26zM1000 280h30v36h-30zM1090 280h30v36h-30zM1252 240h26v32h-26zM1298 240h26v32h-26z"/></g>
-    <circle cx="610" cy="286" r="180" fill="url(#sken)"/><path d="M584 256h52v60h-52z" fill="#FFC65C"/><path d="M610 256v60M584 286h52" stroke="#112825" stroke-width="5"/>
-    <path d="M0 380C290 340 580 370 850 355C1080 342 1260 372 1440 350V430H0Z" fill="#0A1614"/>
+    <defs><radialGradient id="sken"><stop offset="0" stop-color="#F2BE57" stop-opacity=".6"/><stop offset="1" stop-color="#F2BE57" stop-opacity="0"/></radialGradient></defs>
+    <path d="M0 190C180 110 340 160 500 135C700 105 850 190 1030 150C1190 112 1320 160 1440 130V430H0Z" fill="#1B1912"/>
+    <path d="M0 430V240H80V200L170 160L260 200V260H340V180H450V290H530V240L610 200L690 240V300H780V200H900V290H970V250L1060 205L1150 250V300H1230V210H1340V280H1440V430Z" fill="#0C0B08"/>
+    <g fill="#17150F"><path d="M108 240h30v38h-30zM200 240h30v38h-30zM362 210h24v30h-24zM404 210h24v30h-24zM362 258h24v30h-24zM802 230h26v32h-26zM852 230h26v32h-26zM802 282h26v32h-26zM1000 280h30v36h-30zM1090 280h30v36h-30zM1252 240h26v32h-26zM1298 240h26v32h-26z"/></g>
+    <circle cx="610" cy="286" r="180" fill="url(#sken)"/><path d="M584 256h52v60h-52z" fill="#F2BE57"/><path d="M610 256v60M584 286h52" stroke="#0C0B08" stroke-width="5"/>
+    <path d="M0 380C290 340 580 370 850 355C1080 342 1260 372 1440 350V430H0Z" fill="#0A0907"/>
   </svg>
   <div class="wrap bar">
     <a class="brand" href="#"><img src="img/ikon-192.png" alt=""><span data-t="appname">Prepper Stock</span></a>
