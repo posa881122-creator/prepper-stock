@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Galleri: Prepper Stock</title>
 <meta name="description" content="Bilder och filmer om beredskap. Lager, väskor, utrustning och annat som hör till.">
-<meta name="theme-color" content="#1E3326">
+<meta name="theme-color" content="#0A0907">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Galleri: Prepper Stock">
 <meta property="og:description" content="Bilder och filmer om beredskap. Lager, väskor och utrustning.">
@@ -22,13 +22,13 @@
 @font-face { font-family: "Barlow"; src: url(../fonts/Barlow-SemiBold.woff) format("woff"); font-weight: 600; font-display: swap; }
 
 :root {
-  --forest: #1E3326;
-  --moss: #34513B;
-  --brass: #D4A537;
-  --straw: #F1E3A4;
-  --lichen: #E5EADF;
-  --coal: #142019;
-  --mute: #4D5F51;
+  --forest: #0A0907;
+  --moss: #51421F;
+  --brass: #E5B24A;
+  --straw: #F4ECDD;
+  --lichen: #0A0907;
+  --coal: #F4ECDD;
+  --mute: #CDBF9F;
   --display: "Barlow Condensed", "Arial Narrow", sans-serif;
   --body: "Barlow", system-ui, sans-serif;
   --wrap: 1120px;
@@ -102,7 +102,7 @@ footer a { color: var(--straw); }
 
 @media (max-width: 640px) {
   .grid { column-gap: 12px; }
-  .card { margin-bottom: 12px; border-radius: 12px; }
+  .card { border-radius: 12px; }
   .card figcaption { padding: 10px 13px 12px; font-size: 15px; }
   .box .txt { padding: 0 16px; font-size: 15px; bottom: 74px; }
   .box .inner { padding: 56px 12px 128px; }
@@ -111,6 +111,26 @@ footer a { color: var(--straw); }
 @media (prefers-reduced-motion: no-preference) {
   .card, .knapp { transition: box-shadow .18s ease, background .18s ease; }
 }
+
+/* svart och guld */
+.grid { columns: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 18px; align-items: start; }
+.card { margin: 0; }
+:root { color-scheme: dark; }
+body { background: radial-gradient(1000px 560px at 85% 0, #3A2A08, transparent 70%) no-repeat, #0A0907; }
+.top { background: none; }
+.head h1 { color: #E5B24A; font-size: clamp(44px, 8vw, 76px); }
+.head p { color: #DCD0B6; }
+main { padding-top: 20px; }
+.card { background: #14110B; box-shadow: 0 0 0 1px #3A301A; }
+.card:hover { box-shadow: 0 0 0 1px #B98F3C, 0 14px 34px rgba(0, 0, 0, .6); }
+.card .pic { background: #0F0C07; }
+.card figcaption { color: #F4ECDD; }
+.tom { background: #14110B; border-color: #51421F; }
+.tom h2 { color: #E5B24A; }
+.box { background: rgba(6, 5, 3, .96); }
+.box .txt { color: #F4ECDD; } .box .nr { color: #A8987A; }
+footer { background: #070604; color: #A8987A; border-top: 1px solid #2C2416; }
+footer a { color: #E5B24A; }
 </style>
 </head>
 <body>

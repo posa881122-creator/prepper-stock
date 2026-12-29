@@ -381,6 +381,19 @@ footer { background: #050504; color: var(--mute); }
   .private { margin-top: 64px; padding: 64px 0; }
   .calc { padding: 64px 0; }
 }
+
+/* hela appskärmar, från överst till sista raden */
+.f-media.shot.hel { height: auto; padding: 44px 0; }
+@media (min-width: 861px) { .feature:has(.hel) { align-items: start; } .feature:has(.hel) .f-text { position: sticky; top: 90px; padding-top: 44px; } }
+@media (max-width: 860px) { .f-media.shot.hel { height: auto; padding: 28px 0; } }
+/* rutan om att lagret är privat */
+.priv { padding: 0 0 84px; }
+.priv-box { display: grid; grid-template-columns: auto 1fr; gap: 28px; align-items: center; border: 1px solid #8A6A2A; border-radius: 24px; padding: 34px 38px; background: radial-gradient(130% 120% at 0 0, #4A350D, transparent 62%), #0F0C07; }
+.priv-box svg { width: 74px; height: 74px; stroke: #E5B24A; }
+.priv-box h2 { margin: 0 0 8px; }
+.priv-box p { margin: 0; max-width: 46em; color: #DCCFB2; }
+.priv-box a { color: #E5B24A; }
+@media (max-width: 640px) { .priv { padding-bottom: 56px; } .priv-box { grid-template-columns: 1fr; gap: 16px; padding: 28px 24px; } .priv-box svg { width: 56px; height: 56px; } }
 </style>
 </head>
 <body>
@@ -419,7 +432,7 @@ footer { background: #050504; color: var(--mute); }
       <p class="note" data-t="note">Gratis att ladda ner. Pro är ett engångsköp på 99 kr.</p>
       <div class="qr"><img src="img/qr-app.svg" width="112" height="112" alt="QR-kod till prepperstock.se/app" data-alt="qr_alt"><div><strong data-t="qr_h">Skanna med mobilen</strong><span data-t="qr_p">Kameran öppnar rätt butik, Google Play eller App Store.</span></div></div>
     </div>
-    <div class="hero-phone"><div class="rull" id="rull" tabindex="0" aria-label="Startsidan i appen"><img data-img="s-hel" alt="" data-alt="alt1"><img class="meny" data-img="s-meny" alt=""></div></div>
+    <div class="hero-phone"><div class="rull" id="rull" tabindex="0" aria-label="Startsidan i appen"><img data-img="s-hel" width="720" height="3006" alt="" data-alt="alt1"><img class="meny" data-img="s-meny" alt=""></div></div>
   </div>
 </header>
 
@@ -459,6 +472,14 @@ footer { background: #050504; color: var(--mute); }
   </div>
 </section>
 
+<section class="priv" aria-labelledby="pb-h">
+  <div class="wrap"><div class="priv-box">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l8 3v6c0 5-3.4 8.500-8 10-4.6-1.5-8-5-8-10v-6zM8.5 12l2.500 2.500 4.500-5"/></svg>
+    <div><h2 id="pb-h" data-t="pb_h">Ditt lager är privat</h2>
+    <p><span data-t="pb_p">Allt sparas i din egen telefon och lämnar den bara om du själv väljer att dela det. Vi kan inte se vad du har hemma, och du behöver inget konto.</span> <a href="#offline" data-t="pb_a">Läs mer</a></p></div>
+  </div></div>
+</section>
+
 <section class="famband" id="familjesynk" aria-labelledby="fam-h">
   <div class="wrap fam-grid">
     <div class="fam-text">
@@ -492,7 +513,7 @@ footer { background: #050504; color: var(--mute); }
 <section class="features" aria-label="Funktioner" data-al="features">
   <div class="wrap">
     <article class="feature">
-      <div class="f-media pair two"><img data-img="s-plats" alt="" data-alt="alt23" loading="lazy"><img data-img="s-steg" alt="" data-alt="alt24" loading="lazy"></div>
+      <div class="f-media pair two"><img data-img="s-plats" width="720" height="1429" alt="" data-alt="alt23" loading="lazy"><img data-img="s-steg" width="720" height="1429" alt="" data-alt="alt24" loading="lazy"></div>
       <div class="f-text">
         <h3 data-t="f10_h"></h3>
         <p data-t="f10_p"></p>
@@ -506,7 +527,7 @@ footer { background: #050504; color: var(--mute); }
       </div>
     </article>
     <article class="feature">
-      <div class="f-media shot"><img data-img="s-dagar" alt="" data-alt="alt6" loading="lazy"></div>
+      <div class="f-media shot hel"><img data-img="s-dagar" width="720" height="2591" alt="" data-alt="alt6" loading="lazy"></div>
       <div class="f-text">
         <h3 data-t="f2_h">Se hur länge lagret räcker</h3>
         <p data-t="f2_p">Startsidan visar direkt hur många dagar maten och vattnet räcker för ert hushåll, utifrån kalorier och liter. Siffrorna uppdateras när du lägger till eller tar bort något.</p>
@@ -518,7 +539,7 @@ footer { background: #050504; color: var(--mute); }
       </div>
     </article>
     <article class="feature">
-      <div class="f-media shot"><img data-img="s-lager" alt="" data-alt="alt2" loading="lazy"></div>
+      <div class="f-media shot hel"><img data-img="s-lager" width="720" height="2147" alt="" data-alt="alt2" loading="lazy"></div>
       <div class="f-text">
         <h3 data-t="f1_h">Allt i lagret, med bild och bäst före</h3>
         <p data-t="f1_p">Lägg in varor med bild, antal och bäst före-datum. Överst ser du direkt hur många varor du har, hur många som snart går ut och hur många som redan har gått ut.</p>
@@ -530,7 +551,7 @@ footer { background: #050504; color: var(--mute); }
       </div>
     </article>
     <article class="feature">
-      <div class="f-media shot"><img data-img="s-samlad" alt="" data-alt="alt9" loading="lazy"></div>
+      <div class="f-media shot"><img data-img="s-samlad" width="720" height="1429" alt="" data-alt="alt9" loading="lazy"></div>
       <div class="f-text">
         <h3 data-t="f6_h">Samma vara, flera datum</h3>
         <p data-t="f6_p">Har du köpt samma vara vid olika tillfällen? Då samlas den på ett kort, med alla bäst före-datum i en lista.</p>
@@ -542,7 +563,7 @@ footer { background: #050504; color: var(--mute); }
       </div>
     </article>
     <article class="feature">
-      <div class="f-media shot"><img data-img="s-shop" alt="" data-alt="alt20" loading="lazy"></div>
+      <div class="f-media shot hel"><img data-img="s-shop" width="720" height="1649" alt="" data-alt="alt20" loading="lazy"></div>
       <div class="f-text">
         <h3 data-t="f8_h">Inköpslistan skriver sig själv</h3>
         <p data-t="f8_p">Sätt min och max på en vara. När du har mindre än ditt minimum hemma hamnar varan på inköpslistan i Packlistor, med hur mycket du ska köpa.</p>
@@ -554,7 +575,7 @@ footer { background: #050504; color: var(--mute); }
       </div>
     </article>
     <article class="feature">
-      <div class="f-media pair"><img data-img="s-bob-lista" alt="" data-alt="alt7" loading="lazy"><span class="f-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><img data-img="s-bob" alt="" data-alt="alt3" loading="lazy"></div>
+      <div class="f-media pair"><img data-img="s-bob-lista" width="720" height="1173" alt="" data-alt="alt7" loading="lazy"><span class="f-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><img data-img="s-bob" width="720" height="1173" alt="" data-alt="alt3" loading="lazy"></div>
       <div class="f-text">
         <h3 data-t="f3_h">Bug out bag, packad och klar</h3>
         <p data-t="f3_p">Alla väskor ligger samlade under fliken Bug Out Bag. Tryck på en väska för att öppna den och se allt som ligger i den, med bild och antal. Saker du hämtar från lagret finns kvar i lagret och räknas bara en gång.</p>
@@ -566,7 +587,7 @@ footer { background: #050504; color: var(--mute); }
       </div>
     </article>
     <article class="feature">
-      <div class="f-media pair"><img data-img="s-bil-lista" alt="" data-alt="alt8" loading="lazy"><span class="f-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><img data-img="s-bil" alt="" data-alt="alt5" loading="lazy"></div>
+      <div class="f-media pair"><img data-img="s-bil-lista" width="720" height="1173" alt="" data-alt="alt8" loading="lazy"><span class="f-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><img data-img="s-bil" width="720" height="1173" alt="" data-alt="alt5" loading="lazy"></div>
       <div class="f-text">
         <h3 data-t="f5_h">Bilen, med allt du har i den</h3>
         <p data-t="f5_p">Alla bilar ligger samlade under fliken Bilar. Tryck på en bil för att öppna den och se allt som ligger i den. Lägger du en hel väska i bilen syns den där.</p>
@@ -578,7 +599,7 @@ footer { background: #050504; color: var(--mute); }
       </div>
     </article>
     <article class="feature">
-      <div class="f-media shot"><img data-img="s-kris" alt="" data-alt="alt4" loading="lazy"></div>
+      <div class="f-media shot"><img data-img="s-kris" width="720" height="1429" alt="" data-alt="alt4" loading="lazy"></div>
       <div class="f-text">
         <h3 data-t="f4_h">Krisberedskap, även när nätet är nere</h3>
         <p data-t="f4_p">Välj ditt land så visas länkar till rätt myndigheter. Spara deras råd som PDF, bilder eller egen text, så finns det kvar i telefonen även utan mobilnät.</p>
@@ -589,7 +610,7 @@ footer { background: #050504; color: var(--mute); }
       </div>
     </article>
     <article class="feature">
-      <div class="f-media shot"><img data-img="s-guide" alt="" data-alt="alt10" loading="lazy"></div>
+      <div class="f-media shot"><img data-img="s-guide" width="720" height="1429" alt="" data-alt="alt10" loading="lazy"></div>
       <div class="f-text">
         <h3 data-t="f7_h">Guide för nybörjare, inbyggd i appen</h3>
         <p data-t="f7_p">Fliken Börja preppa tar dig igenom beredskapen hemma i fem steg. Gratis och fungerar utan internet.</p>
@@ -797,6 +818,7 @@ var T = {
     alt21: "Två telefoner som synkar: Sara trycker på Synka och Markus ser vad som är nytt", alt23: "En mötesplats i appen med karta och beskrivning", alt24: "En egen instruktion i fyra steg för strömavbrott", free_7: "Familjesynk",
     langs_h: "Finns på 11 språk", langs_p: "Välj språk i appens inställningar. Hela appen byter språk, även hjälptexterna.",
     insp_h: "Bilder och inspiration", insp_p: "Lager, väskor och utrustning. Titta in i galleriet.", insp_mer: "Se hela galleriet", galleri: "Galleri", film: "Film",
+    pb_h: "Ditt lager är privat", pb_p: "Allt sparas i din egen telefon och lämnar den bara om du själv väljer att dela det. Vi kan inte se vad du har hemma, och du behöver inget konto.", pb_a: "Läs mer",
     priv_h: "Helt offline. Ditt lager stannar hos dig.",
     priv_lead: "Ditt förråd, dina vapen, dina samlingsplatser och din familjs uppgifter är ingen annans sak. Därför stannar allt i din telefon, om du inte själv väljer att dela det med din familj.",
     o1_b: "Ingen server, inget konto",
@@ -878,6 +900,7 @@ var T = {
     alt21: "Two phones syncing: Sarah taps Sync and Mark sees what is new", alt23: "A meeting point in the app with a map and a description", alt24: "Your own four step instruction for a power cut", free_7: "Family Sync",
     langs_h: "Available in 11 languages", langs_p: "Choose the language in the app settings. The whole app switches, including the help texts.",
     insp_h: "Pictures and inspiration", insp_p: "Stockpiles, bags and gear. Take a look in the gallery.", insp_mer: "See the whole gallery", galleri: "Gallery", film: "Video",
+    pb_h: "Your stock is private", pb_p: "Everything is saved on your own phone and only leaves it if you choose to share it. We cannot see what you have at home, and you do not need an account.", pb_a: "Read more",
     priv_h: "Fully offline. Your stock stays with you.",
     priv_lead: "Your supplies, your firearms, your meeting points and your family's details are nobody else's business. That is why everything stays on your phone, unless you choose to share it with your family.",
     o1_b: "No server, no account",

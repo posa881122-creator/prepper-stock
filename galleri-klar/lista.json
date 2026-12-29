@@ -121,6 +121,16 @@
  },
  {
   "typ": "bild",
+  "full": "en-13-family-sync.webp",
+  "mini": "en-13-family-sync-mini.webp",
+  "b": 1600,
+  "h": 2000,
+  "sprak": "en",
+  "sv": "Family Sync",
+  "en": "Family Sync"
+ },
+ {
+  "typ": "bild",
   "full": "sv-01-ha-koll-nar-det-galler.webp",
   "mini": "sv-01-ha-koll-nar-det-galler-mini.webp",
   "b": 1600,
@@ -238,5 +248,15 @@
   "sprak": "sv",
   "sv": "Gratis och Pro",
   "en": "Gratis och Pro"
+ },
+ {
+  "typ": "bild",
+  "full": "sv-13-familjesynk.webp",
+  "mini": "sv-13-familjesynk-mini.webp",
+  "b": 1600,
+  "h": 2000,
+  "sprak": "sv",
+  "sv": "Familjesynk",
+  "en": "Familjesynk"
  }
 ]

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#0A0907"><title>Prepper Stock box for your shop</title><link rel="icon" href="../../img/ikon-192.png">
+<style>
+@font-face{font-family:C;src:url(../../fonts/BarlowCondensed-Bold.woff)}@font-face{font-family:B;src:url(../../fonts/Barlow-Medium.woff)}
+*{box-sizing:border-box;min-width:0}body{margin:0;color-scheme:dark;background:#0A0907;color:#F4ECDD;font:17px/1.6 B,sans-serif}main{max-width:760px;margin:0 auto;padding:36px 20px 80px}
+h1,h2{font-family:C,sans-serif;line-height:1.05;margin:0}h1{font-size:46px;color:#E5B24A}h2{font-size:30px;margin-top:52px}img{width:100%;height:auto;display:block;border-radius:12px;margin:16px 0}
+pre{background:#14110B;border:1px solid #51421F;border-radius:12px;padding:16px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;margin:0 0 14px}button{font:600 17px B,sans-serif;background:#E5B24A;color:#171004;border:0;border-radius:999px;padding:14px 26px;cursor:pointer}a{color:#E5B24A}p{color:#DCD0B6}
+</style></head><body><main>
+<h1>Box for your shop</h1><p>Place the picture on your home page and link it to prepperstock.se. Copy the code, or save the picture. The box is only a picture with a link. It does not track your visitors.</p>
+<p>Lägg bilden på er startsida och länka den till prepperstock.se. Kopiera koden, eller spara bilden. Rutan är bara en bild med en länk. Den spårar inte era besökare.</p>
+<h2>English</h2><a href="https://prepperstock.se/?lang=en"><img src="prepper-stock-en.png" width="1200" height="480" alt="Prepper Stock, keep track of your supplies"></a><pre id="en"></pre><button data-c="en">Copy code</button>
+<h2>Svenska</h2><a href="https://prepperstock.se/?lang=sv"><img src="prepper-stock-sv.png" width="1200" height="480" alt="Prepper Stock, ha koll på ditt förråd"></a><pre id="sv"></pre><button data-c="sv">Kopiera koden</button>
+</main><script>
+var A = { en: "Prepper Stock, keep track of your supplies", sv: "Prepper Stock, ha koll på ditt förråd" };
+Object.keys(A).forEach(function (l) { document.getElementById(l).textContent = '<a href="https://prepperstock.se/?lang=' + l + '"><img src="https://prepperstock.se/partners/ruta/prepper-stock-' + l + '.png" alt="' + A[l] + '" width="600" height="240" style="max-width:100%;height:auto"></a>'; });
+document.querySelectorAll("button").forEach(function (b) { b.onclick = function () { var l = b.dataset.c; navigator.clipboard.writeText(document.getElementById(l).textContent).then(function () { b.textContent = l === "sv" ? "Kopierat" : "Copied"; }); }; });
+</script></body></html>

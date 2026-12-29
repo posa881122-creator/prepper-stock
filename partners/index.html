@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Partners: Prepper Stock</title>
 <meta name="description" content="Butiker och företag som samarbetar med Prepper Stock, och hur ditt företag kan bli partner.">
-<meta name="theme-color" content="#1E3326">
+<meta name="theme-color" content="#0A0907">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Partners: Prepper Stock">
 <meta property="og:description" content="Nå hushåll som aktivt bygger sin beredskap. Ansök om partnerskap med Prepper Stock.">
@@ -14,319 +14,41 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../img/ikon-192.png">
 <style>
-@font-face { font-family: "Barlow Condensed"; src: url(../fonts/BarlowCondensed-Bold.woff) format("woff"); font-weight: 700; font-display: swap; }
-@font-face { font-family: "Barlow"; src: url(../fonts/Barlow-Regular.woff) format("woff"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Barlow"; src: url(../fonts/Barlow-Medium.woff) format("woff"); font-weight: 500; font-display: swap; }
-@font-face { font-family: "Barlow"; src: url(../fonts/Barlow-SemiBold.woff) format("woff"); font-weight: 600; font-display: swap; }
-:root { --forest:#1E3326; --moss:#34513B; --brass:#D4A537; --straw:#F1E3A4; --lichen:#E5EADF; --coal:#142019; --mute:#4D5F51;
-  --display:"Barlow Condensed","Arial Narrow",sans-serif; --body:"Barlow",system-ui,sans-serif; --wrap:1120px; }
-* { box-sizing: border-box; }
-body { margin:0; background:var(--lichen); color:var(--coal); font:400 18px/1.55 var(--body); }
-.wrap { width:100%; max-width:var(--wrap); margin:0 auto; padding:0 16px; }
-.top { background:var(--forest); color:var(--straw); }
-.bar { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 16px; flex-wrap:wrap; }
-.brand { display:flex; align-items:center; gap:10px; color:var(--straw); text-decoration:none; font:700 23px/1 var(--display); }
-.brand img { width:30px; height:30px; border-radius:7px; }
-.lang { display:flex; border:1.5px solid var(--moss); border-radius:999px; overflow:hidden; }
-.lang button { appearance:none; border:0; background:transparent; color:var(--straw); font:500 15px/1 var(--body); padding:9px 14px; cursor:pointer; }
-.lang button[aria-pressed="true"] { background:var(--moss); }
-.head { padding:10px 16px 44px; }
-.back { display:inline-flex; gap:7px; margin-bottom:18px; color:var(--brass); text-decoration:none; font:500 16px/1 var(--body); }
-.head h1 { margin:0; font:700 clamp(40px,7vw,64px)/1.02 var(--display); color:var(--brass); }
-.head p { margin:14px 0 0; max-width:34em; color:#C9D6C2; }
-main { padding:44px 0 90px; }
-h2 { font:700 clamp(30px,4vw,42px)/1.05 var(--display); color:var(--forest); margin:0 0 10px; }
-.tom { background:#fff; border:1.5px dashed #BBC9B4; border-radius:16px; padding:36px 24px; text-align:center; color:var(--mute); margin-bottom:56px; }
-.tom b { display:block; font:700 24px/1.1 var(--display); color:var(--forest); margin-bottom:6px; }
-.apply { background:var(--forest); color:var(--lichen); border-radius:20px; padding:36px 28px; }
-.apply h2 { color:var(--brass); }
-.apply > p { max-width:36em; color:#C9D6C2; }
-.why { margin:24px 0 0; border-left:4px solid var(--brass); background:#26402F; border-radius:0 14px 14px 0; padding:18px 20px; max-width:40em; }
-.why b { display:block; color:var(--brass); font:700 24px/1.1 var(--display); margin-bottom:8px; }
-.why p { color:var(--lichen); margin:0 0 10px; } .why p:last-child { margin:0; }
-.fakta { margin-top:12px; padding-top:12px; border-top:1px solid var(--moss); color:var(--straw) !important; font:600 16px/1.4 var(--body); }
-.points { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin:26px 0; }
-.pt { background:#26402F; border:1.5px solid var(--moss); border-radius:14px; padding:18px; }
-.pt b { display:block; color:var(--straw); font:600 18px/1.3 var(--body); margin-bottom:4px; }
-.pt span { font-size:16px; color:#C9D6C2; }
-.btn { display:inline-flex; align-items:center; gap:10px; background:var(--brass); color:var(--coal); text-decoration:none; font:600 18px/1 var(--body); padding:17px 26px; border-radius:14px; }
-.val { margin-top:18px; background:#26402F; border:1.5px solid var(--moss); border-radius:14px; padding:18px; max-width:460px; }
-.val[hidden] { display:none; }
-.val b { display:block; color:var(--straw); font:600 17px/1.3 var(--body); margin-bottom:12px; }
-.val a, .val button { display:flex; align-items:center; justify-content:space-between; width:100%; margin:0 0 8px; padding:13px 16px; border-radius:10px; border:1.5px solid var(--moss); background:var(--forest); color:var(--straw); font:500 17px/1 var(--body); text-decoration:none; cursor:pointer; text-align:left; }
-.val a:hover, .val button:hover { background:var(--moss); }
-.val .adr { margin-top:6px; font-size:15px; color:#AFC0A8; }
-.mob { margin-top:14px; display:flex; flex-wrap:wrap; align-items:center; gap:10px; color:#C9D6C2; font-size:16px; }
-.mob[hidden] { display:none; }
-.mob button { appearance:none; border:1.5px solid var(--moss); background:var(--forest); color:var(--straw); font:500 15px/1 var(--body); padding:10px 14px; border-radius:10px; cursor:pointer; }
-.small { margin-top:16px; font-size:15px; color:#AFC0A8; }
-/* ===== Sidlayout med telefoner på sidorna ===== */
-.layout { display:grid; grid-template-columns:minmax(0,1fr); gap:44px; }
-.content { min-width:0; }
-.demo { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; }
-.demo-h { margin:0 0 6px; }
-.demo-p { margin:0 0 22px; color:var(--mute); max-width:36em; }
-.side { display:flex; flex-direction:column; align-items:center; }
-.tag { align-self:center; margin-bottom:12px; font:700 14px/1 var(--body); letter-spacing:.12em; text-transform:uppercase; color:var(--forest); background:#fff; border:1.5px solid #BBC9B4; border-radius:999px; padding:8px 14px; }
-.cap { margin:14px 0 0; max-width:340px; text-align:center; font-size:15px; line-height:1.45; color:var(--mute); }
-.cap b { display:block; color:var(--forest); font:700 20px/1.15 var(--display); margin-bottom:3px; }
-@media (min-width:1500px) {
-  .wrap.layout { max-width:1800px; grid-template-columns:minmax(360px,1fr) minmax(0,940px) minmax(360px,1fr); gap:40px; align-items:start; }
-  .layout > .content { grid-column:2; grid-row:1; }
-  .demo { display:contents; }
-  .demo-intro { display:none; }
-  .side.eu { grid-column:1; grid-row:1; justify-self:end; }
-  .side.world { grid-column:3; grid-row:1; justify-self:start; }
-  .side { position:sticky; top:40px; margin-top:150px; }
-}
-@media (max-width:680px) { .demo { grid-template-columns:minmax(0,1fr); gap:40px; } .points { grid-template-columns:1fr; } }
-@media (max-width:420px) { .phone { zoom:1; } }
+@font-face{font-family:BC;src:url(../fonts/BarlowCondensed-Bold.woff)}@font-face{font-family:B;font-weight:400;src:url(../fonts/Barlow-Regular.woff)}@font-face{font-family:B;font-weight:600;src:url(../fonts/Barlow-SemiBold.woff)}
+*{box-sizing:border-box;margin:0;min-width:0}body{color-scheme:dark}:focus-visible{outline:3px solid #FFE0A0;outline-offset:3px}body{background:#0A0907;color:#F4ECDD;font:400 18px/1.55 B,sans-serif;overflow-x:hidden}h1,h2,h3{font-family:BC;line-height:1.02;text-wrap:balance}.w{max-width:1120px;margin:auto;padding:0 24px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0}.br{color:#F4ECDD;text-decoration:none;display:flex;gap:12px;align-items:center;font:20px BC;letter-spacing:.02em}.br img{width:36px;border-radius:9px}.la{border:1px solid #51421F;border-radius:99px;display:flex;overflow:hidden}.la button{background:none;border:0;color:#C6B38A;font:600 15px B,sans-serif;padding:0 16px;height:44px;cursor:pointer}.la [aria-pressed=true]{background:#E5B24A;color:#171004}
+.btn{border:0;cursor:pointer;text-decoration:none;font-family:B,sans-serif;font-size:18px;display:inline-block;background:#E5B24A;color:#171004;font-weight:600;padding:16px 28px;border-radius:12px}
+.hero{position:relative;overflow:hidden;padding:56px 0 0;background:radial-gradient(700px 520px at 78% 55%,#4a350d 0,transparent 70%)}.hg{display:grid;grid-template-columns:1.02fr 1fr;gap:40px;align-items:center}.hero h1{font-size:88px}.hero h1 em{font-style:normal;color:#E5B24A;display:block}.hero p{font-size:20px;color:#CDBF9F;max-width:29em;margin:22px 0 30px}
+.sm{font-size:15px!important;color:#9C8C68!important;margin:18px 0 0!important}
+.ph{border-radius:44px;padding:9px;background:linear-gradient(150deg,#F1D08A,#6d5320 35%,#B98F3C 70%,#3f3013);box-shadow:0 40px 80px #000a}.ph>div{border-radius:36px;overflow:hidden;background:#0B0906;border:6px solid #060605}.ph img{display:block;width:100%;height:auto}
+.duo{position:relative;height:640px}.duo .ph{position:absolute;width:300px}.duo .a{left:14px;top:26px;transform:rotate(-5deg)}.duo .b{right:6px;top:92px;transform:rotate(5deg)}
+.line{height:1px;background:linear-gradient(90deg,transparent,#8a6a2a,transparent)}
+section{padding:88px 0}h2{font-size:54px;margin-bottom:14px}.le{color:#C6B38A;max-width:36em}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}.tri>div{position:relative;border-radius:24px;padding:28px 28px 0;overflow:hidden;border:1px solid #3a3120}.tri h3{font-size:31px;margin-bottom:8px}.tri p{font-size:16.500px;color:#D3C7AE;min-height:5.2em}.tri .ph{width:84%;margin:20px auto -190px}
+.c1{background:radial-gradient(120% 60% at 100% 0,#72260F,transparent),radial-gradient(120% 60% at 0 100%,#37451B,transparent),#10130B}.c2{background:radial-gradient(120% 60% at 100% 0,#7A3A08,transparent),radial-gradient(120% 60% at 0 100%,#2C3A46,transparent),#111315}.c3{background:radial-gradient(120% 60% at 100% 0,#70340F,transparent),radial-gradient(120% 60% at 0 100%,#4A220A,transparent),#0C0806}
+.get{display:grid;grid-template-columns:repeat(4,1fr);margin-top:40px;border-top:1px solid #51421F}.get div{padding:26px 24px 0 0}.get b{display:block;font:25px/1.1 BC;color:#E5B24A;margin-bottom:8px}.get span{font-size:16.500px;color:#CDBF9F}
+.con{display:grid;grid-template-columns:1fr 390px;gap:70px;align-items:center}.st{list-style:none;padding:0;margin-top:34px;display:grid;gap:26px}.st li{display:grid;grid-template-columns:52px 1fr;gap:18px}.st i{font:44px/1 BC;color:#E5B24A;font-style:normal}.st b{font:25px BC;display:block}.st span{color:#CDBF9F;font-size:17px}
+.scr{padding:22px 18px 24px;font-size:14px;line-height:1.4;background:radial-gradient(90% 45% at 100% 0,#3A2A08,#0B0906 75%)}.scr h4{font:27px BC;color:#F2BE4A;border-bottom:2px solid #a57d2c;padding-bottom:8px}.scr .q{font:21px/1.1 BC;margin:16px 0 4px}.scr small{color:#C6B38A}.sh{margin-top:14px;border:1px solid #51421F;border-radius:16px;overflow:hidden;background:#19150D}.sh .t{text-align:center;padding:16px;background:linear-gradient(160deg,#3a2c10,#19150D)}.lo{width:58px;height:58px;border:1.5px dashed #b8923f;border-radius:14px;margin:10px auto 8px;display:grid;place-items:center;font:12px BC;letter-spacing:.08em}.sh .t b{font:22px BC;display:block}.tag{font-size:11px;letter-spacing:.12em;background:#0008;border-radius:6px;padding:4px 9px}.sh .m{padding:14px}.co{border:1.5px dashed #b8923f;border-radius:10px;padding:8px 12px;margin:10px 0;color:#F2BE4A;font:18px BC}.vi{background:#F2BE4A;color:#171004;text-align:center;border-radius:10px;padding:11px;font-weight:600}.ro{margin-top:10px;border:1px solid #51421F;border-radius:14px;background:#19150D;padding:12px 14px}.ro b{display:block}
+.kon{display:inline-block;border:1px solid #8a6a2a;color:#E5B24A;border-radius:99px;padding:6px 16px;font-size:14px;margin-bottom:16px}
+.ap{border:1px solid #8a6a2a;border-radius:28px;padding:64px 40px;text-align:center;background:radial-gradient(600px 300px at 50% 0,#4a350d,transparent),#0f0c07}.ap h2{font-size:64px}.ap p{color:#CDBF9F;max-width:32em;margin:0 auto 28px}
+footer{padding:34px 0 44px;color:#9C8C68;font-size:15px}
+@media(max-width:860px){.hg,.con,.tri{grid-template-columns:1fr}.hero h1{font-size:60px}.get{grid-template-columns:1fr 1fr}.duo{height:470px;width:100%;max-width:350px;margin:auto}.duo .ph{width:min(215px,60%);border-radius:34px;padding:7px}.duo .ph>div{border-radius:27px}.duo .a{left:2px}.duo .b{right:0}h2{font-size:42px}section{padding:60px 0}.ap{padding:48px 22px}.ap h2{font-size:46px}.con{gap:44px}.tri p{min-height:0}}
 
-/* ===== Telefonen ===== */
-.phone { width:290px; max-width:100%; zoom:1.2; background:#0D0F0B; border-radius:44px; padding:10px; box-shadow:0 30px 60px -20px rgba(20,32,25,.55), 0 0 0 1.5px #2A2E22 inset; }
-.scr { position:relative; background:#1C1F17; border-radius:35px; overflow:hidden; padding:34px 14px 16px; color:#ECE3C9; font:400 13px/1.4 var(--body); }
-.scr::before { content:""; position:absolute; top:10px; left:50%; width:84px; height:22px; margin-left:-42px; border-radius:20px; background:#0D0F0B; }
-.ab { display:flex; align-items:center; gap:8px; margin:6px 0 10px; }
-.ab img { width:24px; height:24px; border-radius:6px; }
-.ab span { font:700 17px/1 var(--display); letter-spacing:.04em; text-transform:uppercase; }
-.tabs { display:flex; gap:5px; margin-bottom:12px; white-space:nowrap; overflow:hidden; }
-.tabs i { font-style:normal; font-size:11px; padding:6px 9px; border-radius:999px; background:#2A2E22; color:#CFC6AA; }
-.tabs i.on { background:#D4A537; color:#1C1F17; font-weight:600; }
-.ph-h { font:700 22px/1.02 var(--display); margin:0 0 4px; }
-.ph-p { margin:0 0 10px; font-size:12px; color:#B3AC94; }
-.reg { display:inline-block; margin-bottom:10px; font-size:10.5px; letter-spacing:.06em; text-transform:uppercase; color:#D4A537; border:1px solid #4A4A30; border-radius:999px; padding:4px 9px; }
-.card { background:#262A1F; border:1px solid #3B4030; border-radius:16px; overflow:hidden; margin-bottom:8px; }
-.hero { background:#2F4A35; padding:12px 12px 14px; text-align:center; position:relative; }
-.badge { display:inline-block; font-size:9.5px; letter-spacing:.12em; text-transform:uppercase; background:#1C1F17; color:#ECE3C9; border-radius:6px; padding:4px 7px; }
-.logo { margin:10px auto 0; width:54px; height:54px; border-radius:14px; border:1.5px dashed #8FA48D; display:grid; place-items:center; color:#C9D6C2; font:700 11px/1.1 var(--display); letter-spacing:.06em; }
-.shop { margin-top:8px; font:700 22px/1 var(--display); letter-spacing:.05em; text-transform:uppercase; }
-.ctry { margin-top:5px; font-size:11px; color:#C9D6C2; }
-.ctry b { display:inline-block; font-size:9.5px; letter-spacing:.06em; background:#1C1F17; color:#D4A537; border-radius:4px; padding:2px 5px; margin-right:5px; }
-.body { padding:11px 12px 12px; }
-.body h4 { margin:0 0 3px; font:600 14px/1.25 var(--body); }
-.body p { margin:0 0 9px; font-size:11.5px; color:#B3AC94; }
-.code { display:flex; align-items:center; justify-content:space-between; gap:8px; border:1px dashed #D4A537; border-radius:10px; padding:7px 9px; margin-bottom:9px; }
-.code small { display:block; font-size:8.5px; letter-spacing:.08em; text-transform:uppercase; color:#B3AC94; }
-.code strong { font:700 15px/1.1 var(--display); letter-spacing:.08em; color:#E9C25B; }
-.code em { font-style:normal; font-size:10.5px; border:1px solid #4A4F3C; border-radius:7px; padding:5px 8px; }
-.go { display:block; text-align:center; background:#D4A537; color:#1C1F17; border-radius:10px; padding:9px; font:600 13px/1 var(--body); }
-.row { display:flex; align-items:center; justify-content:space-between; gap:8px; padding:10px 12px; }
-.row div { min-width:0; }
-.row b { display:block; font:600 12.5px/1.25 var(--body); }
-.row span { display:block; font-size:10.5px; color:#B3AC94; }
-.row i { font-style:normal; flex:none; width:28px; height:28px; border-radius:50%; background:#33382A; display:grid; place-items:center; color:#D4A537; font-size:13px; }
-.more { border:1px dashed #4A4F3C; border-radius:14px; padding:9px 12px; margin-bottom:10px; font-size:11px; color:#B3AC94; }
-.more b { display:block; color:#ECE3C9; font:600 12px/1.3 var(--body); }
-.lock { display:flex; gap:6px; font-size:10.5px; line-height:1.4; color:#E2DAC2; }
-
-/* ===== Så går det till ===== */
-.steps { counter-reset:st; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin:0 0 56px; padding:0; list-style:none; }
-.steps li { counter-increment:st; background:#fff; border:1.5px solid #CBD6C4; border-radius:16px; padding:18px 18px 18px; }
-.steps li::before { content:counter(st); display:grid; place-items:center; width:34px; height:34px; border-radius:50%; background:var(--forest); color:var(--brass); font:700 19px/1 var(--display); margin-bottom:10px; }
-.steps b { display:block; font:700 21px/1.1 var(--display); color:var(--forest); margin-bottom:4px; }
-.steps span { font-size:16px; color:var(--mute); }
-#our[hidden] { display:none; }
-.plist { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-bottom:56px; }
-.pcard { display:block; background:#fff; border:1.5px solid #CBD6C4; border-radius:16px; padding:18px; color:var(--coal); text-decoration:none; }
-.pcard img { height:44px; max-width:100%; object-fit:contain; margin-bottom:10px; }
-.pcard b { display:block; font:700 22px/1.1 var(--display); color:var(--forest); }
-.pcard span { font-size:16px; color:var(--mute); }
-.pcard small { display:inline-block; margin-top:8px; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--mute); }
-footer { background:var(--forest); color:#AFC0A8; padding:30px 0 38px; font-size:16px; }
-.foot { display:flex; flex-wrap:wrap; gap:10px 26px; justify-content:space-between; }
-.foot nav { display:flex; gap:10px 24px; flex-wrap:wrap; } footer a { color:var(--straw); }
-</style>
-</head>
-<body>
-<header class="top">
-  <div class="wrap bar">
-    <a class="brand" href="../"><img src="../img/ikon-192.png" alt=""><span>Prepper Stock</span></a>
-    <div class="lang" role="group" aria-label="Språk / Language">
-      <button type="button" data-lang="sv" aria-pressed="true">Svenska</button>
-      <button type="button" data-lang="en" aria-pressed="false">English</button>
-    </div>
-  </div>
-  <div class="wrap head">
-    <a class="back" href="../"><span aria-hidden="true">←</span><span data-t="back">Till startsidan</span></a>
-    <h1 data-t="h1">Partners</h1>
-    <p data-t="lead">Butiker och företag som hjälper människor att bygga sin beredskap. Här ser du hur ett samarbete fungerar, och hur ditt företag syns i appen.</p>
-  </div>
-</header>
-<main><div class="wrap layout">
-<div class="content">
-  <section id="our" hidden>
-    <h2 data-t="our_h">Våra partners</h2>
-    <div class="plist" id="plist"></div>
-  </section>
-
-  <h2 data-t="how_h">Så går ett samarbete till</h2>
-  <ol class="steps">
-    <li><b data-t="s1b">Ni hör av er</b><span data-t="s1">Berätta om butiken, vad ni säljer och vilka länder ni levererar till.</span></li>
-    <li><b data-t="s2b">Vi gör det tillsammans</b><span data-t="s2">Vi utformar er presentation tillsammans: text, bild och en valfri rabattkod. Har ni egna önskemål om hur ni vill synas tar vi gärna hänsyn till dem.</span></li>
-    <li><b data-t="s3b">Ni syns</b><span data-t="s3">Er butik läggs in i appen med nästa uppdatering och här på sidan, tydligt märkt som samarbete.</span></li>
-  </ol>
-
-  <section class="apply">
-    <h2 data-t="ap_h">Ansök om partnerskap</h2>
-    <p data-t="ap_p">Driver du en butik inom beredskap, friluftsliv eller självförsörjning? Då vill vi gärna höra av dig. Företag från alla länder är välkomna.</p>
-    <div class="why">
-      <b data-t="why_h">Varför synas i Prepper Stock?</b>
-      <p data-t="why_1">Prepper Stock används av hushåll som aktivt bygger sin beredskap. Appen visar vad som finns hemma, vad som saknas och vad som snart behöver bytas ut. Som partner hjälper ni dem att fylla luckorna med varor de kan lita på.</p>
-      <p data-t="why_2">När appen visar att vattnet räcker i två dygn, eller att konserverna går ut nästa månad, finns er butik ett tryck bort. Det gör det enkelt för dem att komplettera, och naturligt för er att synas.</p>
-      <p class="fakta" data-t="fakta">Finns på Google Play och i App Store, på 11 språk.</p>
-    </div>
-    <div class="points">
-      <div class="pt"><b data-t="p1b">Synlig i appen</b><span data-t="p1">Möt kunderna där de planerar sina inköp, med er logga och en direktlänk till butiken.</span></div>
-      <div class="pt"><b data-t="p2b">Synlig här</b><span data-t="p2">Extra synlighet på prepperstock.se, med er logga och en direktlänk till butiken.</span></div>
-      <div class="pt"><b data-t="p3b">Tydligt märkt, ni ser resultatet</b><span data-t="p3">Er butik visas märkt som samarbete. Ni får en egen länk och ser besöken från appen i er egen statistik. Appen spårar ingen.</span></div>
-      <div class="pt"><b data-t="p4b">Inga avgifter, inga bindningar</b><span data-t="p4">Det kostar ingenting. Vi ber bara att ni tipsar era kunder om appen, till exempel på er webbplats eller i sociala medier. Ingen ensamrätt, och avtalet kan avslutas när som helst.</span></div>
-    </div>
-    <button type="button" class="btn" id="mail" style="border:0;cursor:pointer" aria-expanded="false" aria-controls="val"><span data-t="btn">Skicka en ansökan</span><span aria-hidden="true">↗</span></button>
-    <div class="mob" id="mob" hidden><span>prepperstock.global@gmail.com</span><button type="button" id="m-copy"><span id="m-copy-t" data-t="v_copy">Kopiera adressen</span></button></div>
-    <div class="val" id="val" hidden>
-      <b data-t="val_b">Hur vill du skicka?</b>
-      <a id="v-gmail" target="_blank" rel="noopener"><span data-t="v_gmail">Öppna i Gmail</span><span aria-hidden="true">↗</span></a>
-      <a id="v-outlook" target="_blank" rel="noopener"><span data-t="v_outlook">Öppna i Outlook</span><span aria-hidden="true">↗</span></a>
-      <a id="v-app"><span data-t="v_app">Öppna i mejlappen</span><span aria-hidden="true">↗</span></a>
-      <button type="button" id="v-copy"><span id="v-copy-t" data-t="v_copy">Kopiera adressen</span><span aria-hidden="true">⧉</span></button>
-      <p class="adr">prepperstock.global@gmail.com</p>
-    </div>
-  </section>
-</div>
-
-<div class="demo" aria-label="Exempel på partnerfliken i appen">
-  <div class="demo-intro" style="grid-column:1/-1">
-    <h2 class="demo-h" data-t="demo_h">Så syns er butik i appen</h2>
-    <p class="demo-p" data-t="demo_p">Partnerfliken visar butiker som levererar dit användaren bor. Användare i EU ser partners från hela EU, och användare utanför EU ser partners som levererar till deras land.</p>
-  </div>
-
-  <div class="side eu">
-    <span class="tag" data-t="ex_eu">Exempel · Inom EU</span>
-    <div class="phone" aria-hidden="true"><div class="scr">
-      <div class="ab"><img src="../img/ikon-192.png" alt=""><span>Prepper Stock</span></div>
-      <div class="tabs"><i data-t="t_stock">Lager</i><i>Bug Out Bag</i><i data-t="t_cars">Bilar</i><i class="on">Partners</i></div>
-      <p class="ph-h" data-t="ph_h">Saknar du något i ditt lager?</p>
-      <p class="ph-p" data-t="ph_p">Utvalda butiker för dig som bygger beredskap.</p>
-      <span class="reg" data-t="reg_eu">Levererar i hela EU</span>
-      <div class="card">
-        <div class="hero"><span class="badge" data-t="badge">Samarbete</span>
-          <div class="logo" data-t="logo">LOGGA</div>
-          <div class="shop" data-t="shop">Er butik</div>
-          <div class="ctry"><b>DE</b><span data-t="c_de">Tyskland</span></div></div>
-        <div class="body"><h4 data-t="eu_t">Långtidslagra din mat</h4><p data-t="eu_d">Förpackningar och tillbehör för torrvaror som ris, bönor och mjöl.</p>
-          <div class="code"><div><small data-t="offer">Erbjudande för appens användare</small><strong data-t="code">RABATTKOD</strong></div><em data-t="copy">Kopiera</em></div>
-          <span class="go" data-t="visit">Besök butiken ↗</span></div>
-      </div>
-      <div class="card row"><div><b data-t="eu2">Butik i Spanien</b><span data-t="eu2d">Vattenfilter och vattendunkar</span></div><i>↗</i></div>
-      <div class="card row"><div><b data-t="eu3">Butik i Finland</b><span data-t="eu3d">Ficklampor, batterier och radio</span></div><i>↗</i></div>
-      <div class="more"><b data-t="more_b">Vill ditt företag synas här?</b><span data-t="more">Ansök på prepperstock.se</span></div>
-      <div class="lock"><span>🔒</span><span data-t="lock">Länkarna öppnas i webbläsaren. Appen skickar ingen information om dig eller ditt lager.</span></div>
-    </div></div>
-    <p class="cap"><b data-t="cap_eu_b">Användare i EU</b><span data-t="cap_eu">ser partners från hela EU.</span></p>
-  </div>
-
-  <div class="side world">
-    <span class="tag" data-t="ex_w">Exempel · Utanför EU</span>
-    <div class="phone" aria-hidden="true"><div class="scr">
-      <div class="ab"><img src="../img/ikon-192.png" alt=""><span>Prepper Stock</span></div>
-      <div class="tabs"><i data-t="t_stock">Lager</i><i>Bug Out Bag</i><i data-t="t_cars">Bilar</i><i class="on">Partners</i></div>
-      <p class="ph-h" data-t="ph_h">Saknar du något i ditt lager?</p>
-      <p class="ph-p" data-t="ph_p">Utvalda butiker för dig som bygger beredskap.</p>
-      <span class="reg" data-t="reg_w">Levererar till ditt land</span>
-      <div class="card">
-        <div class="hero"><span class="badge" data-t="badge">Samarbete</span>
-          <div class="logo" data-t="logo">LOGGA</div>
-          <div class="shop" data-t="shop">Er butik</div>
-          <div class="ctry"><b>US</b><span data-t="c_us">USA</span></div></div>
-        <div class="body"><h4 data-t="w_t">Vatten för hela familjen</h4><p data-t="w_d">Vattentankar, filter och reningstabletter för hemmet och bilen.</p>
-          <div class="code"><div><small data-t="offer">Erbjudande för appens användare</small><strong data-t="code">RABATTKOD</strong></div><em data-t="copy">Kopiera</em></div>
-          <span class="go" data-t="visit">Besök butiken ↗</span></div>
-      </div>
-      <div class="card row"><div><b data-t="w2">Butik i Kanada</b><span data-t="w2d">Friluftsutrustning och kök</span></div><i>↗</i></div>
-      <div class="card row"><div><b data-t="w3">Butik i Australien</b><span data-t="w3d">Första hjälpen och nödmat</span></div><i>↗</i></div>
-      <div class="more"><b data-t="more_b">Vill ditt företag synas här?</b><span data-t="more">Ansök på prepperstock.se</span></div>
-      <div class="lock"><span>🔒</span><span data-t="lock">Länkarna öppnas i webbläsaren. Appen skickar ingen information om dig eller ditt lager.</span></div>
-    </div></div>
-    <p class="cap"><b data-t="cap_w_b">Användare utanför EU</b><span data-t="cap_w">ser partners som levererar till deras land eller region.</span></p>
-  </div>
-</div>
-</div></main>
-<footer><div class="wrap foot"><span>© 2026 Poles Nathan Oshalem</span>
-<nav><a href="../" data-t="start">Startsidan</a><a href="../privacy/" data-t="privacy">Integritetspolicy</a></nav></div></footer>
-<script>
-var T = {
- sv: { back:"Till startsidan", h1:"Partners", lead:"Butiker och företag som hjälper människor att bygga sin beredskap. Här ser du hur ett samarbete fungerar, och hur ditt företag syns i appen.",
-  our_h:"Våra partners", how_h:"Så går ett samarbete till",
-  s1b:"Ni hör av er", s1:"Berätta om butiken, vad ni säljer och vilka länder ni levererar till.", s2b:"Vi gör det tillsammans", s2:"Vi utformar er presentation tillsammans: text, bild och en valfri rabattkod. Har ni egna önskemål om hur ni vill synas tar vi gärna hänsyn till dem.", s3b:"Ni syns", s3:"Er butik läggs in i appen med nästa uppdatering och här på sidan, tydligt märkt som samarbete.",
-  demo_h:"Så syns er butik i appen", demo_p:"Partnerfliken visar butiker som levererar dit användaren bor. Användare i EU ser partners från hela EU, och användare utanför EU ser partners som levererar till deras land.",
-  ex_eu:"Exempel · Inom EU", ex_w:"Exempel · Utanför EU", t_stock:"Lager", t_cars:"Bilar", ph_h:"Saknar du något i ditt lager?", ph_p:"Utvalda butiker för dig som bygger beredskap.",
-  reg_eu:"Levererar i hela EU", reg_w:"Levererar till ditt land", badge:"Samarbete", logo:"LOGGA", shop:"Er butik", c_de:"Tyskland", c_us:"USA",
-  eu_t:"Långtidslagra din mat", eu_d:"Förpackningar och tillbehör för torrvaror som ris, bönor och mjöl.", w_t:"Vatten för hela familjen", w_d:"Vattentankar, filter och reningstabletter för hemmet och bilen.",
-  offer:"Erbjudande för appens användare", code:"RABATTKOD", copy:"Kopiera", visit:"Besök butiken ↗",
-  eu2:"Butik i Spanien", eu2d:"Vattenfilter och vattendunkar", eu3:"Butik i Finland", eu3d:"Ficklampor, batterier och radio",
-  w2:"Butik i Kanada", w2d:"Friluftsutrustning och kök", w3:"Butik i Australien", w3d:"Första hjälpen och nödmat",
-  more_b:"Vill ditt företag synas här?", more:"Ansök på prepperstock.se", lock:"Länkarna öppnas i webbläsaren. Appen skickar ingen information om dig eller ditt lager.",
-  cap_eu_b:"Användare i EU", cap_eu:"ser partners från hela EU.", cap_w_b:"Användare utanför EU", cap_w:"ser partners som levererar till deras land eller region.",
-  ap_h:"Ansök om partnerskap", ap_p:"Driver du en butik inom beredskap, friluftsliv eller självförsörjning? Då vill vi gärna höra av dig. Företag från alla länder är välkomna.",
-  why_h:"Varför synas i Prepper Stock?", why_1:"Prepper Stock används av hushåll som aktivt bygger sin beredskap. Appen visar vad som finns hemma, vad som saknas och vad som snart behöver bytas ut. Som partner hjälper ni dem att fylla luckorna med varor de kan lita på.", why_2:"När appen visar att vattnet räcker i två dygn, eller att konserverna går ut nästa månad, finns er butik ett tryck bort. Det gör det enkelt för dem att komplettera, och naturligt för er att synas.", fakta:"Finns på Google Play och i App Store, på 11 språk.",
-  p1b:"Synlig i appen", p1:"Möt kunderna där de planerar sina inköp, med er logga och en direktlänk till butiken.", p2b:"Synlig här", p2:"Extra synlighet på prepperstock.se, med er logga och en direktlänk till butiken.",
-  p3b:"Tydligt märkt, ni ser resultatet", p3:"Er butik visas märkt som samarbete. Ni får en egen länk och ser besöken från appen i er egen statistik. Appen spårar ingen.", p4b:"Inga avgifter, inga bindningar", p4:"Det kostar ingenting. Vi ber bara att ni tipsar era kunder om appen, till exempel på er webbplats eller i sociala medier. Ingen ensamrätt, och avtalet kan avslutas när som helst.",
-  btn:"Skicka en ansökan", small:"Mejlet blir färdigt ifyllt. Skriv gärna på svenska eller engelska.", val_b:"Hur vill du skicka?", v_gmail:"Öppna i Gmail", v_outlook:"Öppna i Outlook", v_app:"Öppna i mejlappen", v_copy:"Kopiera adressen", copied:"Adressen är kopierad",
-  start:"Startsidan", privacy:"Integritetspolicy",
-  subj:"Ansökan om partnerskap: Prepper Stock", body:"Företag:\nWebbplats:\nLand:\nLevererar till:\nVad ni säljer:\nRabattkod till appens användare (valfritt):\nKontaktperson:\n" },
- en: { back:"Back to start", h1:"Partners", lead:"Shops and companies that help people build their preparedness. See how a partnership works, and how your company appears in the app.",
-  our_h:"Our partners", how_h:"How a partnership works",
-  s1b:"You get in touch", s1:"Tell us about your shop, what you sell and which countries you ship to.", s2b:"We set it up together", s2:"We design your presentation together: text, picture and an optional discount code. If you have your own wishes for how you want to appear, we are happy to take them into account.", s3b:"You are seen", s3:"Your shop is added to the app in the next update and here on this page, clearly labelled as a partnership.",
-  demo_h:"How your shop appears in the app", demo_p:"The partner tab shows shops that ship to where the user lives. Users in the EU see partners from the whole EU, and users outside the EU see partners that ship to their country.",
-  ex_eu:"Example · Within the EU", ex_w:"Example · Outside the EU", t_stock:"Stock", t_cars:"Cars", ph_h:"Missing something in your stock?", ph_p:"Selected shops for people who build preparedness.",
-  reg_eu:"Ships across the EU", reg_w:"Ships to your country", badge:"Partner", logo:"LOGO", shop:"Your shop", c_de:"Germany", c_us:"United States",
-  eu_t:"Store your food for the long term", eu_d:"Packaging and accessories for dry goods like rice, beans and flour.", w_t:"Water for the whole family", w_d:"Water tanks, filters and purification tablets for home and car.",
-  offer:"Offer for app users", code:"DISCOUNT", copy:"Copy", visit:"Visit the shop ↗",
-  eu2:"Shop in Spain", eu2d:"Water filters and jerrycans", eu3:"Shop in Finland", eu3d:"Torches, batteries and radios",
-  w2:"Shop in Canada", w2d:"Outdoor gear and cooking", w3:"Shop in Australia", w3d:"First aid and emergency food",
-  more_b:"Want your company here?", more:"Apply at prepperstock.se", lock:"Links open in your browser. The app sends no information about you or your stock.",
-  cap_eu_b:"Users in the EU", cap_eu:"see partners from the whole EU.", cap_w_b:"Users outside the EU", cap_w:"see partners that ship to their country or region.",
-  ap_h:"Apply for partnership", ap_p:"Do you run a shop for preparedness, outdoor living or self sufficiency? We would love to hear from you. Companies from every country are welcome.",
-  why_h:"Why partner with Prepper Stock?", why_1:"Prepper Stock is used by households that actively build their preparedness. The app shows what they have at home, what is missing and what soon needs replacing. As a partner, you help them fill the gaps with products they can trust.", why_2:"When the app shows that the water will last two days, or that the canned food expires next month, your shop is one tap away. That makes it easy for them to restock, and natural for you to be seen.", fakta:"Available on Google Play and the App Store, in 11 languages.",
-  p1b:"Visible in the app", p1:"Meet customers where they plan their purchases, with your logo and a direct link to your shop.", p2b:"Visible here", p2:"Extra visibility on prepperstock.se, with your logo and a direct link to your shop.",
-  p3b:"Clearly labelled, you see the results", p3:"Your shop is labelled as a partnership. You get your own link and see visits from the app in your own statistics. The app tracks no one.", p4b:"No fees, no commitment", p4:"It costs nothing. We only ask that you tell your customers about the app, for example on your website or social media. Non exclusive, and the agreement can be ended at any time.",
-  btn:"Send an application", small:"The email is filled in for you. Write in English or Swedish.", val_b:"How do you want to send it?", v_gmail:"Open in Gmail", v_outlook:"Open in Outlook", v_app:"Open in your email app", v_copy:"Copy the address", copied:"Address copied",
-  start:"Home", privacy:"Privacy policy",
-  subj:"Partnership application: Prepper Stock", body:"Company:\nWebsite:\nCountry:\nShips to:\nWhat you sell:\nDiscount code for app users (optional):\nContact person:\n" }
-};
-/* PARTNERS: lägg till en rad per partner när ett avtal finns. Är listan tom visas inte avsnittet Våra partners alls.
-   Exempel: { namn:"Butiken", url:"https://butiken.se/?ref=prepperstock", logga:"../img/partner-butiken.png", sv:"Vad de säljer", en:"What they sell", region:"EU" } */
-var PARTNERS = [];
-function partners(){ var box=document.getElementById("plist"), sec=document.getElementById("our");
- sec.hidden = PARTNERS.length===0; box.innerHTML="";
- PARTNERS.forEach(function(p){ var a=document.createElement("a"); a.className="pcard"; a.href=p.url; a.target="_blank"; a.rel="noopener sponsored";
-  if(p.logga){ var i=document.createElement("img"); i.src=p.logga; i.alt=""; a.appendChild(i); }
-  var b=document.createElement("b"); b.textContent=p.namn; a.appendChild(b);
-  var s=document.createElement("span"); s.textContent=p[lang]||p.en||""; a.appendChild(s);
-  var m=document.createElement("small"); m.textContent=lang==="sv"?"Samarbete":"Partner"; a.appendChild(m);
-  box.appendChild(a); }); }
-var lang;
-function render(){ var t=T[lang]; document.documentElement.lang=lang;
- document.querySelectorAll("[data-t]").forEach(function(e){ var k=e.getAttribute("data-t"); if(t[k]) e.textContent=t[k]; });
- document.querySelectorAll("[data-lang]").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-lang")===lang?"true":"false"); });
- var to="prepperstock.global@gmail.com", su=encodeURIComponent(t.subj), bo=encodeURIComponent(t.body);
- document.getElementById("v-gmail").href="https://mail.google.com/mail/?view=cm&fs=1&to="+to+"&su="+su+"&body="+bo;
- document.getElementById("v-outlook").href="https://outlook.live.com/mail/0/deeplink/compose?to="+to+"&subject="+su+"&body="+bo;
- document.getElementById("v-app").href="mailto:"+to+"?subject="+su+"&body="+bo; partners(); }
-var mobil=/Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent));
-if(mobil) document.getElementById("mob").hidden=false;
-function kopiera(id){ var el=document.getElementById(id);
- function ok(){ el.textContent=T[lang].copied; setTimeout(function(){ el.textContent=T[lang].v_copy; },2500); }
- if(navigator.clipboard){ navigator.clipboard.writeText("prepperstock.global@gmail.com").then(ok,function(){}); } }
-document.getElementById("m-copy").addEventListener("click",function(){ kopiera("m-copy-t"); });
-document.getElementById("mail").addEventListener("click",function(){ if(mobil){ location.href=document.getElementById("v-app").href; return; } var v=document.getElementById("val"); v.hidden=!v.hidden; this.setAttribute("aria-expanded", v.hidden?"false":"true"); });
-document.getElementById("v-copy").addEventListener("click",function(){ var el=document.getElementById("v-copy-t");
- function ok(){ el.textContent=T[lang].copied; setTimeout(function(){ el.textContent=T[lang].v_copy; },2500); }
- if(navigator.clipboard){ navigator.clipboard.writeText("prepperstock.global@gmail.com").then(ok,function(){}); } });
-document.addEventListener("click",function(e){ var l=e.target.closest("[data-lang]"); if(l){ lang=l.getAttribute("data-lang"); try{localStorage.setItem("ps-lang",lang);}catch(x){} render(); }});
-var saved=null; try{saved=localStorage.getItem("ps-lang");}catch(x){}
-var q=(location.search.match(/[?&]lang=(sv|en)/)||[])[1];
-lang=q||saved||((navigator.language||"").toLowerCase().indexOf("sv")===0?"sv":"en"); render();
-</script>
-</body>
-</html>
+.lk{margin-top:14px;border:1px solid #51421F;border-left:4px solid #E5B24A;border-radius:14px;background:#19150D;padding:14px}.lk b.h{font-weight:600;display:block;margin-bottom:10px}.sel{border:1px solid #51421F;border-radius:10px;padding:10px 12px;display:flex;justify-content:space-between}.li{margin-top:10px;border:1px solid #51421F;border-radius:10px;padding:10px 12px;display:grid;grid-template-columns:38px 1fr auto;gap:12px;align-items:center;background:#262014}.li i{width:38px;height:38px;border-radius:9px;border:1.5px dashed #b8923f;display:grid;place-items:center;font:10px BC;letter-spacing:.06em}.li b{display:block;font-weight:600}.li u{text-decoration:none;font-size:19px;color:#F2BE4A}.no{margin-top:14px;color:#C6B38A;font-size:13px}
+.val{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}.val[hidden]{display:none}.val a,.val button{border:1px solid #8a6a2a;border-radius:10px;background:#19150D;color:#F4ECDD;padding:0 18px;height:46px;display:inline-flex;align-items:center;font:600 16px B,sans-serif;text-decoration:none;cursor:pointer}.ap .adr{margin:20px auto 0;font-size:16px;overflow-wrap:anywhere}footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}footer a{color:#C6B38A;margin-left:18px}
+.get.g3{grid-template-columns:repeat(4,1fr)}@media(max-width:860px){.get.g3{grid-template-columns:1fr}.get div{padding:20px 0}.get div+div{border-top:1px solid #2b2415}}@media(max-width:400px){.hero h1{font-size:54px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.tri{align-items:stretch}.tri>.k,.kol>.k{position:relative;border-radius:24px;padding:28px 24px;overflow:hidden;border:1px solid #3a3120}.kol{display:flex;flex-direction:column;gap:28px;padding:0!important;border:0!important;overflow:visible!important}.k h3{font-size:31px;margin-bottom:8px}.k p{font-size:16.500px;color:#D3C7AE;min-height:7.9em}.k .ph{width:100%!important;max-width:320px;margin:10px auto 0!important}.c1m{background:radial-gradient(120% 40% at 0 0,#2f3b14,transparent),#0A0C07}
+.pv{flex:1;display:flex;flex-direction:column;justify-content:center;background:radial-gradient(130% 80% at 50% 0,#4a350d,transparent),#0f0c07;border-color:#8a6a2a!important}.pv svg{margin-bottom:14px}.pv p{min-height:0!important}.pv strong{font:27px/1.15 BC;color:#E5B24A;margin-top:18px}
+.duo{height:690px}.duo .a{height:640px;overflow:hidden}.duo .a>div{height:100%}.duo .b{top:46px}.con .ph{max-width:390px;width:100%;margin:auto}
+@media(max-width:860px){.k p{min-height:0}.duo{height:500px}.duo .a{height:450px}}#plist{display:flex;flex-wrap:wrap;gap:16px;margin-top:26px}#plist a{border:1px solid #51421F;border-radius:16px;padding:20px;background:#19150D;color:#F4ECDD;text-decoration:none;display:grid;gap:4px;min-width:220px}#plist img{height:48px}#plist small{color:#E5B24A}</style></head><body>
+<div class=hero><div class=w><div class=top><a class=br href="../"><img src=../img/ikon-192.png width=36 height=36 alt="">PREPPER STOCK</a><div class=la role=group aria-label="Språk / Language"><button data-lang=sv>Svenska</button><button data-lang=en>English</button></div></div><div class=hg><div><h1><span data-t=h1a>Er butik.</span><em data-t=h1b>Precis när den behövs.</em></h1><p data-t=lead>Prepper Stock visar vad folk har hemma, vad som börjar ta slut och vad som går ut härnäst. Som partner hjälper ni dem att fylla luckorna.</p><a class=btn href="#apply" data-t=cta>Bli partner</a><p class=sm data-t=sm>Inga avgifter. Inga bindningar. Företag från alla länder är välkomna.</p></div><div class=duo><div class="ph a"><div><img loading=lazy data-i=start src=../img/sv-partner-start.webp alt=""></div></div><div class="ph b"><div><img loading=lazy data-i=partner src=../img/sv-partner-partner.webp alt=""></div></div></div></div></div></div><div class=line></div>
+<section id=our hidden><div class=w><h2 data-t=our_h></h2><div id=plist></div></div></section><section><div class=w><h2 data-t=m_h>Ögonblicket när de behöver fylla på</h2><p class=le data-t=m_p>Det här ser era framtida kunder i appen.</p><div class=tri><div class="k c3"><h3 data-t=a_h>Startsidan</h3><p data-t=a_p>Användaren ser hur många dagar maten och vattnet räcker, vad som snart går ut och genvägar till alla flikar.</p><div class="ph"><div><img loading=lazy data-i=start src=../img/sv-partner-start.webp alt=""></div></div></div><div class="k c1m"><h3 data-t=b_h>Lagret</h3><p data-t=b_p>Allt som finns hemma, med bild, antal och bäst före. Användaren lägger in det själv.</p><div class="ph"><div><img loading=lazy data-i=lager src=../img/sv-partner-lager.webp alt=""></div></div></div><div class=kol><div class="k c1"><h3 data-t=c_h>Inköpslistan</h3><p data-t=c_p>Användaren väljer ett minimum. Finns det mindre hemma hamnar varan på listan. Då är det dags att handla.</p><div class="ph"><div><img loading=lazy data-i=shop src=../img/sv-partner-shop.webp alt=""></div></div></div><div class="k pv"><svg viewBox="0 0 24 24" width=54 height=54 fill=none stroke=#E5B24A stroke-width=1.5 stroke-linecap=round stroke-linejoin=round aria-hidden=true><path d="M12 2.500l8 3v6c0 5-3.400 8.500-8 10-4.600-1.500-8-5-8-10v-6zM8.500 12l2.500 2.500 4.500-5"/></svg><h3 data-t=v_h>Användarens lager är privat</h3><p data-t=v_p>Allt sparas i användarens egen telefon och lämnar den bara om användaren själv väljer att dela det. Varken ni eller vi kan se vad någon har hemma, och ingen behöver skapa ett konto.</p><strong data-t=v_q>Ni syns för användaren. Användarens lager syns aldrig för er.</strong></div></div></div></div></section><div class=line></div>
+<section><div class=w><h2 data-t=g_h>Det här får ni</h2><div class="get g3"><div><b data-t=g1b>Synlig på hemsidan</b><span data-t=g1>Er logga och en direktlänk till butiken på prepperstock.se.</span></div><div><b data-t=g2b>Synlig i appen</b><span data-t=g2>En egen länk i partnerfliken, som är planerad till en kommande version. Ett tryck och kunden är hos er.</span></div><div><b data-t=g3b>Egen statistik</b><span data-t=g3>Ni får en egen länk och ser besöken hos er. Appen spårar ingen.</span></div><div><b data-t=g4b>Inga avgifter</b><span data-t=g4>Vi ber bara att ni tipsar era kunder om appen. Ni kan avsluta när ni vill.</span></div></div></div></section><div class=line></div>
+<section><div class="w con"><div><span class=kon data-t=kon>Förhandsvisning av den planerade fliken</span><h2 data-t=f_h>Ett tryck, och de är hos er</h2><p class=le data-t=f_p>Kunden väljer land, ser butikerna som levererar dit och trycker på er länk. Butiken öppnas i webbläsaren.</p><ol class=st><li><i>1</i><div><b data-t=s1b>Ni hör av er</b><span data-t=s1>Berätta om butiken, vad ni säljer och vart ni levererar.</span></div></li><li><i>2</i><div><b data-t=s2b>Vi gör det tillsammans</b><span data-t=s2>Vi kommer överens om texten, och en rabattkod om ni vill ge en.</span></div></li><li><i>3</i><div><b data-t=s3b>Ni syns</b><span data-t=s3>Först här på hemsidan, och i appen när partnerfliken släpps. Alltid tydligt märkt som samarbete.</span></div></li></ol></div><div class="ph"><div><img loading=lazy data-i=partner src=../img/sv-partner-partner.webp alt=""></div></div></div></section>
+<section style="padding-top:0" id=apply><div class=w><div class=ap><h2 data-t=ap_h>Vill ni bli en av de första?</h2><p data-t=ap_p>Driver ni en butik inom beredskap, friluftsliv eller självförsörjning? Berätta om den.</p><button class=btn id=go aria-expanded=false aria-controls=val data-t=btn>Skicka en ansökan</button><div class=val id=val hidden><a id=gm target=_blank rel=noopener>Gmail</a><a id=ol target=_blank rel=noopener>Outlook</a><a id=mt data-t=mejl></a><button id=cp data-t=kop></button></div><p class=adr>prepperstock.global@gmail.com</p></div></div></section>
+<footer><div class=w><span>© 2026 Poles Nathan Oshalem</span><nav><a href="../" data-t=start></a><a href="../privacy/" data-t=priv></a></nav></div></footer>
+<script>{const T={"sv": {"h1a": "Er butik.", "h1b": "Precis när den behövs.", "lead": "Prepper Stock är en app där hushåll håller ordning på sin egen mat, sitt vatten och sin utrustning. När något behöver fyllas på hjälper ni dem att hitta rätt vara.", "cta": "Bli partner", "sm": "Inga avgifter. Inga bindningar. Företag från alla länder är välkomna.", "m_h": "Så ser appen ut", "m_p": "Tre av flikarna, så som användaren ser dem i sin egen telefon. Innehållet på bilderna är påhittat.", "a_h": "Startsidan", "a_p": "Användaren ser hur många dagar maten och vattnet räcker, vad som snart går ut och genvägar till alla flikar.", "b_h": "Lagret", "b_p": "Allt som finns hemma, med bild, antal och bäst före. Användaren lägger in det själv.", "c_h": "Inköpslistan", "c_p": "Användaren väljer ett minimum. Finns det mindre hemma hamnar varan på listan. Då är det dags att handla.", "g_h": "Det här får ni", "g1b": "Synlig på hemsidan", "g1": "Er logga och en länk till butiken på prepperstock.se.", "g2b": "Synlig i appen", "g2": "Er butik får en egen länk i fliken Partners. Fliken är planerad till en kommande version av appen.", "g3b": "Egen länk", "g3": "Med er egen länk ser ni i er statistik hur många som kom från Prepper Stock. Appen skickar inget om användaren eller lagret.", "g4b": "Inga avgifter", "g4": "Det kostar ingenting. I utbyte visar ni Prepper Stock i en liten ruta på er startsida. Ni kan avsluta när ni vill.", "kon": "Så är den planerade fliken tänkt", "f_h": "En egen flik för partners", "f_p": "Partners får en egen flik i appen, bredvid de andra. Användaren väljer land, ser vilka butiker som levererar dit och trycker på en butik. Då öppnas butikens hemsida i webbläsaren.", "s1b": "Ni hör av er", "s1": "Berätta om butiken, vad ni säljer och vilka länder ni levererar till.", "s2b": "Vi gör det tillsammans", "s2": "Vi kommer överens om texten om er butik, och om ni vill ge användarna en rabattkod. Ni får en färdig ruta med Prepper Stock att lägga på er startsida.", "s3b": "Ni syns", "s3": "Först på prepperstock.se. När fliken släpps syns ni även i appen. Det står alltid tydligt att det är ett samarbete.", "ap_h": "Vill ni bli en av de första?", "ap_p": "Driver ni en butik inom beredskap, friluftsliv eller självförsörjning? Berätta kort om den, så svarar vi.", "btn": "Skicka en ansökan", "mejl": "Öppna mejlappen", "kop": "Kopiera adressen", "kopd": "Adressen är kopierad", "our_h": "Våra partners", "start": "Startsidan", "priv": "Integritetspolicy", "subj": "Ansökan om partnerskap: Prepper Stock", "body": "Företag:\nWebbplats:\nLand:\nLevererar till:\nVad ni säljer:\nRabattkod till appens användare (valfritt):\nKontaktperson:\n", "v_h": "Användarens lager är privat", "v_p": "Allt sparas i användarens egen telefon och lämnar den bara om användaren själv väljer att dela det. Varken ni eller vi kan se vad någon har hemma, och ingen behöver skapa ett konto.", "v_q": "Ni syns för användaren. Användarens lager syns aldrig för er."}, "en": {"h1a": "Your shop.", "h1b": "Right when they need it.", "lead": "Prepper Stock is an app where households keep track of their own food, water and gear. When something needs restocking, you help them find the right product.", "cta": "Become a partner", "sm": "No fees. No commitment. Companies from every country are welcome.", "m_h": "What the app looks like", "m_p": "Three of the tabs, as users see them on their own phone. The content in the pictures is made up.", "a_h": "The start page", "a_p": "Users see how many days their food and water last, what expires soon and shortcuts to every tab.", "b_h": "The stock", "b_p": "Everything they have at home, with photo, amount and best before date. Users add it themselves.", "c_h": "The shopping list", "c_p": "Users choose a minimum. If there is less at home, the item lands on the list. That is when it is time to shop.", "g_h": "What you get", "g1b": "Seen on our website", "g1": "Your logo and a link to your shop on prepperstock.se.", "g2b": "Seen in the app", "g2": "Your shop gets its own link in the Partners tab. The tab is planned for an upcoming version of the app.", "g3b": "Your own link", "g3": "With your own link, your statistics show how many visitors came from Prepper Stock. The app sends nothing about the user or their stock.", "g4b": "No fees", "g4": "It costs nothing. In return, you show Prepper Stock in a small box on your home page. You can end it whenever you want.", "kon": "How the planned tab is meant to look", "f_h": "A tab of its own for partners", "f_p": "Partners get their own tab in the app, next to the others. Users pick a country, see which shops ship there and tap a shop. Its website then opens in the browser.", "s1b": "You get in touch", "s1": "Tell us about your shop, what you sell and which countries you ship to.", "s2b": "We set it up together", "s2": "We agree on the text about your shop, and whether you want to give users a discount code. You get a ready-made box with Prepper Stock for your home page.", "s3b": "You are seen", "s3": "First on prepperstock.se. When the tab is released, you are also seen in the app. It always says clearly that it is a partnership.", "ap_h": "Want to be one of the first?", "ap_p": "Do you run a shop for preparedness, outdoor living or self sufficiency? Tell us briefly about it and we will reply.", "btn": "Send an application", "mejl": "Open your email app", "kop": "Copy the address", "kopd": "Address copied", "our_h": "Our partners", "start": "Home", "priv": "Privacy policy", "subj": "Partnership application: Prepper Stock", "body": "Company:\nWebsite:\nCountry:\nShips to:\nWhat you sell:\nDiscount code for app users (optional):\nContact person:\n", "v_h": "The user’s stock is private", "v_p": "Everything is saved on the user’s own phone and only leaves it if the user chooses to share it. Neither you nor we can see what anyone has at home, and no one needs an account.", "v_q": "Users see you. You never see their stock."}},$=i=>document.getElementById(i),A='prepperstock.global@gmail.com';let L='sv';/* PARTNERS: lägg till en rad per partner när ett avtal finns. Är listan tom visas inte avsnittet Våra partners.
+ Exempel: { namn:'Butiken', url:'https://butiken.se/?ref=prepperstock', logga:'../img/partner-butiken.png', sv:'Vad de säljer', en:'What they sell' } */const PARTNERS=[];
+function draw(){const t=T[L];document.documentElement.lang=L;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[e.dataset.t]);document.querySelectorAll('[data-i]').forEach(e=>e.src='../img/'+L+'-partner-'+e.dataset.i+'.webp');$('our').hidden=!PARTNERS.length;$('plist').replaceChildren(...PARTNERS.map(p=>{const a=document.createElement('a');a.href=p.url;a.target='_blank';a.rel='noopener sponsored';if(p.logga){const i=new Image;i.src=p.logga;i.alt='';a.append(i)}const b=document.createElement('b');b.textContent=p.namn;const s=document.createElement('span');s.textContent=p[L]||p.en||'';const m=document.createElement('small');m.textContent=L==='sv'?'Samarbete':'Partner';a.append(b,s,m);return a}));document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===L));const s=encodeURIComponent(t.subj),b=encodeURIComponent(t.body);$('gm').href='https://mail.google.com/mail/?view=cm&fs=1&to='+A+'&su='+s+'&body='+b;$('ol').href='https://outlook.live.com/mail/0/deeplink/compose?to='+A+'&subject='+s+'&body='+b;$('mt').href='mailto:'+A+'?subject='+s+'&body='+b}
+document.querySelectorAll('[data-lang]').forEach(b=>b.onclick=()=>{L=b.dataset.lang;try{localStorage.setItem('ps-lang',L)}catch(e){}draw()});$('go').onclick=()=>{const v=$('val');v.hidden=!v.hidden;$('go').setAttribute('aria-expanded',!v.hidden)};$('cp').onclick=()=>{navigator.clipboard?.writeText(A).then(()=>{$('cp').textContent=T[L].kopd;setTimeout(()=>$('cp').textContent=T[L].kop,2500)},()=>{})};
+{const q=(location.search.match(/[?&]lang=(sv|en)/)||[])[1];let s=null;try{s=localStorage.getItem('ps-lang')}catch(e){}L=q||(T[s]?s:/^sv/i.test(navigator.language||'')?'sv':'en')}draw()}</script></body></html>
